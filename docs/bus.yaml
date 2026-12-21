@@ -5,6 +5,9 @@ emits:
   ovos.document.print:
     when: '"print my brick list" – the order slip as a page to print (in Emkay a "Tap to print" button)'
     data: '{id, title, html}'
+  ovos.build_buddy.offer:
+    when: 'a set was chosen after "what can I build?" – Build Buddy can offer its instructions'
+    data: '{source, id, name}'
 listens:
   ovos.document.print.response:
     does: 'the device shows a "Tap to print" button: Bricks says so'

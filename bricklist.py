@@ -52,3 +52,32 @@ class BrickList:
     @property
     def total(self):
         return sum(line["count"] for line in self.items)
+
+
+class MySets:
+    """The sets you have – told by voice ("I have set 31062"), kept on the device."""
+
+    def __init__(self, folder):
+        self.path = Path(folder) / "my-sets.json"
+        self.sets = []
+        if self.path.exists():
+            try:
+                self.sets = json.loads(self.path.read_text(encoding="utf-8"))
+            except ValueError:
+                self.sets = []
+
+    def _save(self):
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(self.sets, indent=1), encoding="utf-8")
+
+    def add(self, num):
+        if num not in self.sets:
+            self.sets.append(num)
+            self._save()
+
+    def remove(self, num):
+        if num in self.sets:
+            self.sets.remove(num)
+            self._save()
+            return True
+        return False

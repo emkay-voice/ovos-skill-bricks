@@ -612,5 +612,9 @@
     "count": "Combien",
     "got": "Je l'ai",
     "footer": "Fait par Briques pour Emkay. Données des briques : Rebrickable. LEGO® est une marque du Groupe LEGO."
-  }
+  },
+  "negations": [
+    "plus",
+    "pas"
+  ]
 }

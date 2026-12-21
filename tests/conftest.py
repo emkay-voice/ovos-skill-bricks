@@ -80,6 +80,8 @@ def skill(tmp_path, web):
     s.catalogue = Catalogue(tmp_path, "https://emkay.ai/bricks-data/", get=web)
     from ovos_skill_bricks.bricklist import BrickList
     s.bricks = BrickList(tmp_path / "list")
+    from ovos_skill_bricks.bricklist import MySets
+    s.my_sets = MySets(tmp_path / "list")
     s.said, s.shown, s.replies, s.pages = [], [], [], []
     s.speak_dialog = lambda name, data=None, *a, **k: s.said.append((name, data or {}))
     s.get_response = lambda dialog="", *a, **k: (s.said.append((dialog, {})), s.replies.pop(0) if s.replies else None)[1]

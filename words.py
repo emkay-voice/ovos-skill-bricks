@@ -136,3 +136,9 @@ def choice(answer, labels, words):
     if n is not None and 1 <= n <= len(labels):
         return n - 1
     return None
+
+
+def negated(text, words):
+    """Does the sentence say no – "ich habe Set 31062 nicht mehr", "I don't have set 31062"?"""
+    text = " " + (text or "").lower() + " "
+    return any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", text) for n in words["negations"])

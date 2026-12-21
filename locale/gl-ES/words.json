@@ -610,5 +610,9 @@
     "count": "Cantas",
     "got": "Xa a teño",
     "footer": "Feito por Pezas para Emkay. Datos das pezas de Rebrickable. LEGO® é unha marca do Grupo LEGO."
-  }
+  },
+  "negations": [
+    "non",
+    "xa non"
+  ]
 }

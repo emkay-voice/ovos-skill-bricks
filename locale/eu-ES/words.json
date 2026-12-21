@@ -632,5 +632,8 @@
     "count": "Zenbat",
     "got": "Badut",
     "footer": "Piezak-ek Emkay-rentzat egina. Piezen datuak Rebrickable-tik. LEGO® LEGO Taldearen marka da."
-  }
+  },
+  "negations": [
+    "ez"
+  ]
 }

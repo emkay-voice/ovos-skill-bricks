@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-bricks"
-version = "0.1.0a3"
+version = "0.1.0a4"
 description = "Find LEGO bricks by voice - what a part is, its colours, the sets it's in and its element number for Pick a Brick. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}

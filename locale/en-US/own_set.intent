@@ -1,0 +1,10 @@
+i (have|own|got) lego set number {number}
+i (have|own|got) lego set {number}
+i (have|own|got) set number {number}
+i (have|own|got) set {number}
+add set number {number} to my sets
+add set {number} to my sets
+i have got lego set number {number}
+i have got lego set {number}
+i have got set number {number}
+i have got set {number}

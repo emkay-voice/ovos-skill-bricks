@@ -20,3 +20,11 @@
 {"utterance": "hasi pieza zerrenda berri bat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
 {"utterance": "inprimatu nire pieza zerrenda", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
 {"utterance": "egin eskaera orri bat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "lego multzoa zenbakia 31062 daukat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "gehitu multzoa zenbakia 31062 nire multzoetara", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "ez daukat multzoa zenbakia 31062 jada", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "kendu multzoa zenbakia 31062 nire multzoetatik", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "zein multzo dauzkat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "zein lego multzo dauzkat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "zer eraiki dezaket", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "zer eraiki dezaket nire piezekin", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

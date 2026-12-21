@@ -98,6 +98,10 @@ class Catalogue:
     def index(self):
         return self.json("index.json") or []
 
+    def set_index(self):
+        """Every set: [number, name, year, theme, number of parts]."""
+        return self.json("set-index.json") or []
+
     # ---- finding a part from a description ----------------------------------
 
     def find(self, wanted, limit=5):

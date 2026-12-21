@@ -625,5 +625,9 @@
     "footer": "Lavet af Klodser til Emkay. Klodsdata fra Rebrickable. LEGO® er et varemærke tilhørende LEGO-koncernen."
   },
   "plain_bare": "{a} gange {b} {kind}",
-  "item": "{colour} {name}"
+  "item": "{colour} {name}",
+  "negations": [
+    "ikke",
+    "længere"
+  ]
 }

@@ -43,7 +43,8 @@ from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
 from . import slip, words
-from .bricklist import BrickList
+from . import ideas
+from .bricklist import BrickList, MySets
 from .catalogue import DATA_URL, Catalogue, best_color, set_num
 
 #: a brick is offered as a choice only if it is in at least this share of the sets the best one is in
@@ -84,6 +85,8 @@ class BricksSkill(OVOSSkill):
     def initialize(self):
         self.catalogue = Catalogue(self.file_system.path, self.settings.get("data_url") or DATA_URL)
         self.bricks = BrickList(self.file_system.path)
+        self.my_sets = MySets(self.file_system.path)
+        self.offered_sets = []    # the sets on the screen to choose from, after "what can I build?"
         self.last = None          # the brick last found or shown: what "put it on my list" means
         self.offered = []         # the bricks on the screen to choose from, while a choice is open
         self.add_event(f"{self.skill_id}.select", self.handle_tapped)      # a tap on a choice (GUI-1 legacy)
@@ -210,6 +213,11 @@ class BricksSkill(OVOSSkill):
         self._tell(parts[picked], colours)
 
     def _picked(self, value):
+        for idea in self.offered_sets:
+            if idea["num"] == str(value):
+                self.offered_sets = []
+                self._tell_idea(idea)
+                return
         for part, colours in self.offered:
             if part["num"] == str(value):
                 self.offered = []
@@ -386,6 +394,95 @@ class BricksSkill(OVOSSkill):
         self.bus.emit(Message("ovos.document.print",
                               {"id": "bricks-order-slip", "title": texts["title"], "html": page}))
         self.speak_dialog("order_slip", {"total": self.bricks.total})
+
+    # ---- my sets, and what I can build with them ------------------------------
+
+    @intent_handler("own_set.intent")
+    def handle_own_set(self, message):
+        self._safely(self._own_set, message)
+
+    def _own_set(self, message):
+        if words.negated(message.data.get("utterance"), self.words):   # "ich habe Set 31062 nicht mehr"
+            self.handle_forget_set(message)
+            return
+        num = number_in(message)
+        s = num and self.catalogue.set(num)
+        if not s:
+            self.speak_dialog("set_unknown", {"num": words.digits((num or "?").split("-")[0])})
+            return
+        self.my_sets.add(s["num"])
+        self.speak_dialog("my_set_added", {"num": words.digits(s["num"].split("-")[0]), "name": s["name"]})
+        self._show(s["img"], s["name"], f"{s['num']} · {s['parts_count']}")
+
+    @intent_handler("forget_set.intent")
+    def handle_forget_set(self, message):
+        num = number_in(message)
+        full = set_num(num) if num else None
+        if full and self.my_sets.remove(full):
+            self.speak_dialog("my_set_removed", {"num": words.digits(full.split("-")[0])})
+        else:
+            self.speak_dialog("my_set_not_mine", {"num": words.digits((num or "?").split("-")[0])})
+
+    @intent_handler("my_sets.intent")
+    def handle_my_sets(self, message):
+        self._safely(self._my_sets, message)
+
+    def _my_sets(self, message):
+        if not self.my_sets.sets:
+            self.speak_dialog("my_sets_none")
+            return
+        names = [(self.catalogue.set(n) or {}).get("name", n) for n in self.my_sets.sets]
+        self.speak_dialog("my_sets", {"count": len(names), "names": words.listing(names, self.words)})
+
+    @intent_handler("ideas.intent")
+    def handle_ideas(self, message):
+        self._safely(self._ideas, message)
+
+    def _ideas(self, message):
+        if not self.my_sets.sets:
+            self.speak_dialog("my_sets_none")
+            return
+        self.speak_dialog("thinking")
+        found = ideas.ideas(self.catalogue, self.my_sets.sets)
+        if not found:
+            self.speak_dialog("ideas_none")
+            return
+        self.offered_sets = list(found)
+        self.gui["prompt"] = self._text("which_set")
+        self.gui["items"] = [{"label": f"{i}. {f['name']} – {f['percent']} %", "value": f["num"], "image": f["img"] or ""}
+                             for i, f in enumerate(found, 1)]
+        self.gui.show_page("SYSTEM_select", override_idle=120)
+        self.speak_dialog("ideas", {"count": len(found)})
+        answer = self.get_response("which_set", num_retries=1)
+        if not self.offered_sets:                        # a tap on the screen answered first
+            return
+        picked = words.choice(answer, [f["name"] for f in found], self.words) if answer else None
+        self.offered_sets = []
+        if picked is None:
+            self.speak_dialog("not_chosen")
+            return
+        self._tell_idea(found[picked])
+
+    def _tell_idea(self, idea):
+        missing = sum(q for *_, q in idea["missing"])
+        num = idea["num"].split("-")[0]
+        self._show(idea["img"], idea["name"], f"{idea['num']} · {idea['percent']} %")
+        if not missing:
+            self.speak_dialog("idea_complete", {"name": idea["name"]})
+        else:
+            self.speak_dialog("idea", {"name": idea["name"], "percent": idea["percent"], "missing": missing})
+            if idea["exact"] < idea["percent"]:
+                self.speak_dialog("idea_colours")
+            if self.ask_yesno("add_missing_q", {"missing": missing}) == "yes":
+                for part_num, colour_id, qty in idea["missing"]:
+                    part = self.catalogue.part(part_num) or {"num": part_num, "name": part_num, "colors": []}
+                    colour = next((c for c in part["colors"] if c["id"] == colour_id), None)
+                    self.bricks.add({"num": part_num, "name": part["name"], "color": colour_id,
+                                     "el": newest_element(colour["el"]) if colour else None,
+                                     "img": colour["img"] if colour else None}, qty)
+                self.speak_dialog("added_missing", {"count": missing, "total": self.bricks.total})
+        self.bus.emit(Message("ovos.build_buddy.offer", {"source": "lego", "id": idea["num"], "name": idea["name"]}))
+        self.speak_dialog("build_hint", {"num": words.digits(num)})
 
     def handle_printing(self, message):
         if (message.data or {}).get("id") == "bricks-order-slip" and message.data.get("shown") == "tap":

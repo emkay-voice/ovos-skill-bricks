@@ -659,5 +659,10 @@
     "count": "Anzahl",
     "got": "Habe ich",
     "footer": "Gemacht von Steine für Emkay. Steindaten von Rebrickable. LEGO® ist eine Marke der LEGO Gruppe."
-  }
+  },
+  "negations": [
+    "nicht",
+    "kein",
+    "keine"
+  ]
 }

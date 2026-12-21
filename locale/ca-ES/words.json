@@ -611,5 +611,9 @@
     "count": "Quantes",
     "got": "La tinc",
     "footer": "Fet per Peces per a Emkay. Dades de les peces de Rebrickable. LEGO® és una marca del Grup LEGO."
-  }
+  },
+  "negations": [
+    "no",
+    "ja no"
+  ]
 }

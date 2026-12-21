@@ -1,1 +1,1 @@
-{"num": "6000-1", "name": "Big Box", "year": 1990, "theme": 1, "parts_count": 500, "img": null, "parts": [], "minifigs": [], "sets": []}
+{"num": "6000-1", "name": "Big Box", "year": 1990, "theme": 1, "parts_count": 500, "img": null, "parts": [["3001", 4, 10], ["3001", 15, 1], ["3004", 4, 8], ["3023", 0, 4], ["3001", 4, 1, 1]], "minifigs": [], "sets": []}

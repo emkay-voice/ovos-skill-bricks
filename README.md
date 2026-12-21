@@ -19,6 +19,7 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 - "Put it on my brick list" · "I need four of those"
 - "What's on my brick list?" · "Take it off my brick list" · "Clear my brick list"
 - "Print my brick list" / "Make an order slip"
+- "I have set 31062" · "Which sets do I have?" · "What can I build?"
 
 ## How it works
 
@@ -54,10 +55,20 @@ part in that colour.
   features ("with a clip", "with a handle"). The words for each language are in
   [`locale/<lang>/words.json`](https://github.com/emkay-voice/ovos-skill-bricks/blob/main/locale/en-US/words.json).
 
+- **What can I build?** Tell Bricks which sets you have ("I have set 31062"),
+  and it finds sets you can (almost) build with their bricks – shown with
+  pictures and how much of each you have. Children build in whatever colour
+  they have, so a brick counts in any colour (Bricks says when some are in
+  other colours). Pick one, and Bricks offers to put the missing bricks on
+  your brick list, and hands the set to
+  [Build Buddy](https://github.com/emkay-voice/ovos-skill-build-buddy)
+  (`ovos.build_buddy.offer`), which turns the pages of its instructions.
+  Only your rarer bricks are used to look for ideas, so it takes a handful of
+  look-ups, not hundreds; parts packs, books and minifigure series are left out.
+
 ## Coming
 
-- What can I build from these bricks? – from your list, your sets or your Rebrickable collection,
-  and then straight on to Build Buddy ([#5](https://github.com/emkay-voice/ovos-skill-bricks/issues/5))
+- Loose bricks you have, and your Rebrickable collection, as a source for "what can I build?"
 
 ## Settings
 

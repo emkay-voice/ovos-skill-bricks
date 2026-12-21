@@ -19,3 +19,11 @@
 {"utterance": "clear my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent"}
 {"utterance": "print my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
 {"utterance": "make an order slip", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
+{"utterance": "i have lego set number 31062", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "add set number 31062 to my sets", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "i don't have set number 31062 anymore", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "remove set number 31062 from my sets", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "which sets do i have", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "what lego sets have i got", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "what can i build", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "what can i build with my bricks", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

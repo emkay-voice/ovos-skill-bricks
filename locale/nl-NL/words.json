@@ -609,5 +609,9 @@
     "count": "Aantal",
     "got": "Heb ik",
     "footer": "Gemaakt door Stenen voor Emkay. Stenendata van Rebrickable. LEGO® is een merk van de LEGO Groep."
-  }
+  },
+  "negations": [
+    "niet",
+    "geen"
+  ]
 }

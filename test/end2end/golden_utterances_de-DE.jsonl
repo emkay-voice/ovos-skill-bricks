@@ -20,3 +20,10 @@
 {"utterance": "fang eine neue steineliste an", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
 {"utterance": "drucke meine steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
 {"utterance": "mach einen bestellzettel", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "ich habe das lego set nummer 31062", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "füge set nummer 31062 zu meinen sets hinzu", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "entferne set nummer 31062 aus meinen sets", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "welche sets habe ich", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "welche lego sets habe ich", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "was kann ich bauen", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "was kann ich mit meinen steinen bauen", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

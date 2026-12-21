@@ -612,5 +612,9 @@
     "count": "Quanti",
     "got": "Ce l'ho",
     "footer": "Fatto da Mattoncini per Emkay. Dati dei mattoncini da Rebrickable. LEGO® è un marchio del Gruppo LEGO."
-  }
+  },
+  "negations": [
+    "non",
+    "più"
+  ]
 }

@@ -625,5 +625,9 @@
     "count": "Antal",
     "got": "Har den",
     "footer": "Gjord av Klossar för Emkay. Klossdata från Rebrickable. LEGO® är ett varumärke som tillhör LEGO-koncernen."
-  }
+  },
+  "negations": [
+    "inte",
+    "längre"
+  ]
 }

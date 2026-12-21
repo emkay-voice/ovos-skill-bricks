@@ -20,3 +20,11 @@
 {"utterance": "tøm min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent"}
 {"utterance": "udskriv min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
 {"utterance": "lav en bestillingsseddel", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
+{"utterance": "jeg har lego sæt nummer 31062", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "jeg ejer lego sæt nummer 31062", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "jeg har ikke sæt nummer 31062 mere", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "fjern sæt nummer 31062 fra mine sæt", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "hvilke sæt har jeg", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "hvilke lego sæt har jeg", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "hvad kan jeg bygge", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "hvad kan jeg bygge med mine klodser", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

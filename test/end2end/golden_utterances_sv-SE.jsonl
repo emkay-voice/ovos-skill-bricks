@@ -20,3 +20,11 @@
 {"utterance": "börja en ny klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
 {"utterance": "skriv ut min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
 {"utterance": "gör en beställningslapp", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "jag har lego set nummer 31062", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "lägg till set nummer 31062 bland mina set", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "jag har inte set nummer 31062 längre", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "ta bort set nummer 31062 från mina set", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "vilka set har jag", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "vilka lego set har jag", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "vad kan jag bygga", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "vad kan jag bygga med mina klossar", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

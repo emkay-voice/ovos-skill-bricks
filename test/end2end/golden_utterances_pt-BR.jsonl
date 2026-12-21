@@ -19,3 +19,11 @@
 {"utterance": "comece uma nova lista de peças", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
 {"utterance": "imprima minha lista de peças", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
 {"utterance": "faça uma folha de pedido", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "eu tenho o set lego número 31062", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "adicione o set número 31062 aos meus sets", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "não tenho mais o set número 31062", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "tire o set número 31062 dos meus sets", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "quais sets eu tenho", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "que sets lego eu tenho", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "o que eu posso construir", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "o que eu posso construir com minhas peças", "lang": "pt-BR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

@@ -20,3 +20,11 @@
 {"utterance": "start en ny klosseliste", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
 {"utterance": "skriv ut klosselisten min", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
 {"utterance": "lag en bestillingslapp", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "jeg har lego sett nummer 31062", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "legg til sett nummer 31062 i settene mine", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "own_set.intent", "machine_generated": true}
+{"utterance": "jeg har ikke sett nummer 31062 lenger", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "fjern sett nummer 31062 fra settene mine", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "forget_set.intent", "machine_generated": true}
+{"utterance": "hvilke sett har jeg", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "hvilke lego sett har jeg", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "my_sets.intent", "machine_generated": true}
+{"utterance": "hva kan jeg bygge", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}
+{"utterance": "hva kan jeg bygge med klossene mine", "lang": "nb-NO", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "ideas.intent", "machine_generated": true}

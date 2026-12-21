@@ -620,5 +620,9 @@
     "count": "Antall",
     "got": "Har den",
     "footer": "Laget av Klosser for Emkay. Klossdata fra Rebrickable. LEGO® er et varemerke som tilhører LEGO-konsernet."
-  }
+  },
+  "negations": [
+    "ikke",
+    "lenger"
+  ]
 }

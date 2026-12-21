@@ -609,5 +609,9 @@
     "count": "Cuántas",
     "got": "La tengo",
     "footer": "Hecho por Piezas para Emkay. Datos de piezas de Rebrickable. LEGO® es una marca del Grupo LEGO."
-  }
+  },
+  "negations": [
+    "no",
+    "ya no"
+  ]
 }
