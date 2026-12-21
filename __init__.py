@@ -111,6 +111,8 @@ class BricksSkill(OVOSSkill):
         self.gui["caption"] = caption
         self.gui["fill"] = "PreserveAspectFit"
         self.gui["background_color"] = "#ffffff"
+        # in a frame, so the face's speech bubble fits beside it (ovos-gui-web; other screens show the picture)
+        self.gui["frame"] = True
         self.gui.show_page("SYSTEM_ImageFrame", override_idle=60)
 
     def _caption(self, colour, element):
