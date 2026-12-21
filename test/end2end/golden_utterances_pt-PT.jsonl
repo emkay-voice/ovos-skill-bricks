@@ -1,0 +1,22 @@
+{"utterance": "procura um tijolo vermelho de dois por quatro", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "procura um tijolo vermelho de dois por quatro com um clip", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "o que é a peça número 3001", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "fala-me da peça número 3001", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "o que é o elemento número 300121", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "procura o elemento número 300121", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "em que cores existe a peça número 3023", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "que cores tem a peça número 3023", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "que sets têm a peça número 3001", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "em que sets está a peça número 3001", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "quantas peças tem o set lego número 10266", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "fala-me do set lego número 10266", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "põe-na na minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "adiciona-a à minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "tira-a da minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "tira a última da minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "o que está na minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "mostra a minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "esvazia a minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "começa uma nova lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "imprime a minha lista de peças", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "faz uma folha de encomenda", "lang": "pt-PT", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

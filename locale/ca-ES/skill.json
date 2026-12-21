@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Peces",
+  "description": "Troba peces de LEGO amb la veu: com es diu una peça, de quins colors existeix, en quins sets surt i el número d'element per buscar a Pick a Brick. Amb una llista de peces i un full de comanda per imprimir.",
+  "examples": [
+    "necessito un maó vermell de dos per quatre",
+    "busca una placa gris fosc d'un per dos amb clip",
+    "què és la peça 3001",
+    "què és l'element 300121",
+    "de quins colors existeix la peça 3023",
+    "quins sets tenen la peça 3001",
+    "quantes peces té el set 10266",
+    "posa-la a la meva llista de peces",
+    "imprimeix la meva llista de peces"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

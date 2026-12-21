@@ -1,0 +1,7 @@
+(finde|ich brauche|ich suche|mir fehlt) (einen|eine|ein|den|die|das) {thing} (stein|steine|platte|platten|fliese|fliesen|dachstein|legostein|legoteil)
+(finde|ich brauche|ich suche|mir fehlt) {thing} (stein|steine|platte|platten|fliese|fliesen|dachstein|legostein|legoteil)
+(finde|ich brauche|ich suche|mir fehlt) (einen|eine|ein) {thing} (stein|platte|fliese|dachstein) mit (einem|einer) {feature}
+(finde|ich brauche|ich suche|mir fehlt) (einen|eine|ein) {thing} (stein|platte|fliese|dachstein) mit {feature}
+(finde|ich brauche|ich suche|mir fehlt) {thing} (stein|platte|fliese|dachstein) mit (einem|einer) {feature}
+(finde|ich brauche|ich suche|mir fehlt) {thing} (stein|platte|fliese|dachstein) mit {feature}
+welches (teil|legoteil) ist (ein|eine) {thing} (stein|platte|fliese)

@@ -1,0 +1,629 @@
+{
+  "numbers": {
+    "en": 1,
+    "ett": 1,
+    "två": 2,
+    "tre": 3,
+    "fyra": 4,
+    "fem": 5,
+    "sex": 6,
+    "sju": 7,
+    "åtta": 8,
+    "nio": 9,
+    "tio": 10,
+    "tolv": 12,
+    "sexton": 16
+  },
+  "by": [
+    "gånger",
+    "x",
+    "-",
+    "på"
+  ],
+  "and": "och",
+  "names": {
+    "brick": "kloss",
+    "plate": "platta",
+    "tile": "slät platta"
+  },
+  "plain": "en {a} gånger {b} {kind}",
+  "plain_bare": "{a} gånger {b} {kind}",
+  "item": "{colour} {name}",
+  "kinds": [
+    {
+      "words": [
+        "rund kloss",
+        "runda klossar",
+        "kon"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "rund platta",
+        "runda plattor",
+        "skål"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "rund slät platta",
+        "runda släta plattor"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "böjd kloss",
+        "rundad takkloss",
+        "båge"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "takkloss",
+        "takklossar",
+        "lutande kloss",
+        "sned kloss"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "kil",
+        "kilplatta"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technickloss",
+        "technic-kloss",
+        "technic kloss"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "basplatta",
+        "byggplatta"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "slät platta",
+        "släta plattor",
+        "tile"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "kloss",
+        "klossar",
+        "klossen",
+        "legokloss"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "platta",
+        "plattor",
+        "plattan"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "balk",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "axel"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pinne",
+        "technicpinne"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "kugghjul"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "hjul",
+        "däck"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "fönster",
+        "dörr"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panel"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clips",
+        "klämma"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "gångjärn"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "axelhål",
+        "krysshål"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "hål"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "knoppar på sidan",
+        "knopp på sidan",
+        "sidoknopp",
+        "sidoknoppar"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "räffla",
+        "skåra"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "handtag",
+        "stång"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "hörn"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "mittknopp"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "ost",
+        "ostkloss"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "omvänd",
+        "upp och ner"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "ihålig knopp",
+        "öppen knopp"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "svart",
+        "svarta"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "vit",
+        "vita",
+        "vitt"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "ljusgrå",
+        "ljusgråa",
+        "ljus grå"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "mörkgrå",
+        "mörkgråa",
+        "mörk grå"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grå",
+        "gråa"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "mörkröd",
+        "mörkröda",
+        "mörk röd"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "röd",
+        "röda",
+        "rött"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "gul",
+        "gula",
+        "gult"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "mörkblå",
+        "mörkblåa",
+        "mörk blå"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "ljusblå",
+        "ljusblåa",
+        "ljus blå",
+        "azurblå"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blå",
+        "blåa",
+        "blått"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "mörkgrön",
+        "mörkgröna",
+        "mörk grön"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "sandgrön"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "limegrön",
+        "lime"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "ljusgrön",
+        "ljusgröna",
+        "ljus grön"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "grön",
+        "gröna",
+        "grönt"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "mörkorange"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "orange"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "mörkbrun",
+        "mörkbruna"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "brun",
+        "bruna",
+        "rödbrun"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "mörkbeige"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "sandfärgad"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "guld",
+        "guldfärgad"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "silver",
+        "silverfärgad"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rosa",
+        "skär"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "lila"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turkos"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "genomskinlig röd",
+        "genomskinliga röda"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "genomskinlig blå",
+        "genomskinliga blåa"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "genomskinlig gul",
+        "genomskinliga gula"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "genomskinlig orange"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "genomskinlig",
+        "genomskinliga",
+        "klar"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "första": 1,
+    "andra": 2,
+    "tredje": 3,
+    "fjärde": 4,
+    "sista": -1,
+    "nummer ett": 1,
+    "nummer en": 1,
+    "nummer två": 2,
+    "nummer tre": 3,
+    "nummer fyra": 4
+  },
+  "slip": {
+    "lang": "sv",
+    "title": "Mina klossar",
+    "intro": "{count} klossar att skaffa – {date}. Skriv elementnumret i sökrutan i Pick a Brick.",
+    "brick": "Kloss",
+    "element": "Elementnummer",
+    "count": "Antal",
+    "got": "Har den",
+    "footer": "Gjord av Klossar för Emkay. Klossdata från Rebrickable. LEGO® är ett varumärke som tillhör LEGO-koncernen."
+  }
+}

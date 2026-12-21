@@ -603,5 +603,6 @@
     "got": "Got it",
     "footer": "Made by Bricks for Emkay. Brick data from Rebrickable. LEGO® is a trademark of the LEGO Group."
   },
-  "plain_bare": "{a} by {b} {kind}"
+  "plain_bare": "{a} by {b} {kind}",
+  "item": "{colour} {name}"
 }

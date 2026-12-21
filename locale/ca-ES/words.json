@@ -1,0 +1,615 @@
+{
+  "numbers": {
+    "un": 1,
+    "una": 1,
+    "dos": 2,
+    "dues": 2,
+    "tres": 3,
+    "quatre": 4,
+    "cinc": 5,
+    "sis": 6,
+    "vuit": 8,
+    "nou": 9,
+    "deu": 10,
+    "dotze": 12,
+    "setze": 16
+  },
+  "by": [
+    "per",
+    "x",
+    "-"
+  ],
+  "and": "i",
+  "names": {
+    "brick": "maó",
+    "plate": "placa",
+    "tile": "rajola"
+  },
+  "plain": {
+    "brick": "un {kind} de {a} per {b}",
+    "plate": "una {kind} de {a} per {b}",
+    "tile": "una {kind} de {a} per {b}"
+  },
+  "plain_bare": "{kind} de {a} per {b}",
+  "item": "{name} {colour}",
+  "kinds": [
+    {
+      "words": [
+        "maó rodó",
+        "maons rodons",
+        "con"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "placa rodona",
+        "plaques rodones",
+        "plat"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "rajola rodona",
+        "rajoles rodones"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "maó corbat",
+        "teula corbada",
+        "corba"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "teula",
+        "teules",
+        "maó inclinat"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "tascó",
+        "placa en tascó"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "maó technic"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "placa base"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "maó",
+        "maons",
+        "bloc"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "placa",
+        "plaques"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "rajola",
+        "rajoles",
+        "placa llisa"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "biga",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "eix"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "passador",
+        "connector"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "engranatge"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "roda",
+        "pneumàtic"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "finestra",
+        "porta"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panell"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "pinça"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "frontissa"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "forat d'eix",
+        "forat en creu"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "forat",
+        "forats"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "tetons al costat",
+        "tetó al costat",
+        "tetons laterals"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "ranura"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "nansa",
+        "barra"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "cantonada"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "tetó central"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "formatge"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "invertida",
+        "invertit",
+        "del revés"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "tetó buit",
+        "tetó obert"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "negre",
+        "negra",
+        "negres"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "blanc",
+        "blanca",
+        "blancs"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "gris clar"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "gris fosc"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "gris",
+        "grisa",
+        "grisos"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "vermell fosc"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "vermell",
+        "vermella",
+        "vermells"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "groc",
+        "groga",
+        "grocs"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "blau fosc"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "blau clar",
+        "blau cel"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blau",
+        "blava",
+        "blaus"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "verd fosc"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "verd sorra"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "verd llima",
+        "llima"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "verd clar"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "verd",
+        "verda",
+        "verds"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "taronja fosc"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "taronja"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "marró fosc"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "marró",
+        "marrons"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "beix fosc"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beix",
+        "sorra"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "daurat",
+        "daurada",
+        "or"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "platejat",
+        "platejada",
+        "plata"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rosa"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "lila",
+        "morat",
+        "morada"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turquesa"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "vermell transparent"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "blau transparent"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "groc transparent"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "taronja transparent"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "transparent",
+        "transparents"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "primera": 1,
+    "primer": 1,
+    "segona": 2,
+    "segon": 2,
+    "tercera": 3,
+    "tercer": 3,
+    "quarta": 4,
+    "quart": 4,
+    "última": -1,
+    "últim": -1,
+    "número u": 1,
+    "número un": 1,
+    "número dos": 2,
+    "número tres": 3,
+    "número quatre": 4
+  },
+  "slip": {
+    "lang": "ca",
+    "title": "Les meves peces",
+    "intro": "{count} peces per aconseguir – {date}. Escriu el número d'element al cercador de Pick a Brick.",
+    "brick": "Peça",
+    "element": "Número d'element",
+    "count": "Quantes",
+    "got": "La tinc",
+    "footer": "Fet per Peces per a Emkay. Dades de les peces de Rebrickable. LEGO® és una marca del Grup LEGO."
+  }
+}

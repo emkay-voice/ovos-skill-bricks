@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Piezak",
+  "description": "Aurkitu LEGO piezak ahotsarekin: nola deitzen den pieza bat, zein koloretan dagoen, zein multzotan agertzen den eta Pick a Brick-en bilatzeko elementu-zenbakia. Pieza zerrenda bat eta inprimatzeko eskaera orri bat ere bai.",
+  "examples": [
+    "bi bider lauko adreilu gorri bat behar dut",
+    "bilatu plaka gris ilun bat bat bider bikoa klip batekin",
+    "zer da pieza 3001",
+    "zer da elementua 300121",
+    "zein koloretan dago pieza 3023",
+    "zein multzotan dago pieza 3001",
+    "zenbat pieza ditu multzoa 10266",
+    "jarri nire pieza zerrendan",
+    "inprimatu nire pieza zerrenda"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Steine",
+  "description": "Finde LEGO-Steine mit der Stimme: wie ein Teil heißt, in welchen Farben es es gibt, in welchen Sets es vorkommt und die Elementnummer für Pick a Brick. Dazu eine Steineliste und ein Bestellzettel zum Ausdrucken.",
+  "examples": [
+    "ich brauche einen roten zwei mal vier stein",
+    "finde eine dunkelgraue eins mal zwei platte mit clip",
+    "was ist teil 3001",
+    "was ist element 300121",
+    "in welchen farben gibt es teil 3023",
+    "welche sets haben teil 3001",
+    "wie viele teile hat set 10266",
+    "setz ihn auf meine steineliste",
+    "drucke meine steineliste"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

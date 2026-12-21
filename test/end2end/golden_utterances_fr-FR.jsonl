@@ -1,0 +1,22 @@
+{"utterance": "trouve une brique rouge deux par quatre", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "trouve une brique rouge deux par quatre avec un clip", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "c'est quoi la pièce numéro 3001", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "qu'est-ce que la pièce numéro 3001", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "c'est quoi l'élément numéro 300121", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "qu'est-ce que l'élément numéro 300121", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "en quelles couleurs existe la pièce numéro 3023", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "quelles couleurs a la pièce numéro 3023", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "quels sets ont la pièce numéro 3001", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "dans quels sets est la pièce numéro 3001", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "combien de pièces y a-t-il dans le set lego numéro 10266", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "parle-moi du set lego numéro 10266", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "mets-la sur ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "mets la sur ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "enlève-la de ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "enlève la dernière de ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "qu'y a-t-il sur ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "montre ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "vide ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "commence une nouvelle liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "imprime ma liste de briques", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "fais un bon de commande", "lang": "fr-FR", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

@@ -1,0 +1,7 @@
+(busca|atopa|necesito|fáltame|estou buscando) (un|unha|o|a) (ladrillo|ladrillos|placa|placas|baldosa|baldosas|tella|peza de lego) {thing}
+(busca|atopa|necesito|fáltame|estou buscando) (ladrillo|ladrillos|placa|placas|baldosa|baldosas|tella|peza de lego) {thing}
+(busca|atopa|necesito|fáltame) (un|unha) (ladrillo|placa|baldosa|tella) {thing} con (un|unha) {feature}
+(busca|atopa|necesito|fáltame) (un|unha) (ladrillo|placa|baldosa|tella) {thing} con {feature}
+(busca|atopa|necesito|fáltame) (ladrillo|placa|baldosa|tella) {thing} con (un|unha) {feature}
+(busca|atopa|necesito|fáltame) (ladrillo|placa|baldosa|tella) {thing} con {feature}
+que peza é (un|unha) (ladrillo|placa|baldosa) {thing}

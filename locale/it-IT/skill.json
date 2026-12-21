@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mattoncini",
+  "description": "Trova mattoncini LEGO con la voce: come si chiama un pezzo, in quali colori esiste, in quali set si trova e il numero di elemento da cercare in Pick a Brick. Con una lista dei mattoncini e un foglio d'ordine da stampare.",
+  "examples": [
+    "mi serve un mattoncino rosso due per quattro",
+    "trova una piastra grigio scuro uno per due con clip",
+    "cos'è il pezzo 3001",
+    "cos'è l'elemento 300121",
+    "in quali colori esiste il pezzo 3023",
+    "quali set hanno il pezzo 3001",
+    "quanti pezzi ha il set 10266",
+    "mettilo nella mia lista dei mattoncini",
+    "stampa la mia lista dei mattoncini"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

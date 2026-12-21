@@ -1,0 +1,22 @@
+{"utterance": "finde einen roten zwei mal vier stein", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "finde einen roten zwei mal vier stein mit einem clip", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "was ist teil nummer 3001", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "erzähl mir was über teil nummer 3001", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "was ist element nummer 300121", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "schlag element nummer 300121 nach", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "in welchen farben gibt es teil nummer 3023", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "welche farben hat teil nummer 3023", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "welche sets haben teil nummer 3001", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "in welchen sets ist teil nummer 3001", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "wie viele teile hat das lego set nummer 10266", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "erzähl mir was über das lego set nummer 10266", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "setz ihn auf meine steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "ich brauche 4 davon", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "nimm ihn von meiner steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "lösch ihn von meiner steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "was steht auf meiner steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "zeig mir meine steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "leere meine steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "fang eine neue steineliste an", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "drucke meine steineliste", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "mach einen bestellzettel", "lang": "de-DE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

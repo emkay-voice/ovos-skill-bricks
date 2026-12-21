@@ -1,0 +1,22 @@
+{"utterance": "bilatu adreilu gorri bi bider lauko", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "gorri bi bider lauko adreilu bat behar dut", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "zer da pieza zenbakia 3001", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "esan pieza zenbakia 3001", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "zer da elementua zenbakia 300121", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "bilatu elementua zenbakia 300121", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "zein koloretan dago pieza zenbakia 3023", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "zein kolore ditu pieza zenbakia 3023", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "zein multzotan dago pieza zenbakia 3001", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "zein multzok dute pieza zenbakia 3001", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "zenbat pieza ditu lego multzoa zenbakia 10266", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "esan lego multzoa zenbakia 10266", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "jarri nire pieza zerrendan", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "4 behar ditut", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "kendu nire pieza zerrendatik", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "kendu azkena nire pieza zerrendatik", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "zer dago nire pieza zerrendan", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "erakutsi nire pieza zerrenda", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "hustu nire pieza zerrenda", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "hasi pieza zerrenda berri bat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "inprimatu nire pieza zerrenda", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "egin eskaera orri bat", "lang": "eu-ES", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

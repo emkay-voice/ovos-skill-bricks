@@ -1,0 +1,636 @@
+{
+  "numbers": {
+    "bat": 1,
+    "bateko": 1,
+    "bi": 2,
+    "biko": 2,
+    "hiru": 3,
+    "hiruko": 3,
+    "lau": 4,
+    "lauko": 4,
+    "bost": 5,
+    "boseko": 5,
+    "sei": 6,
+    "seiko": 6,
+    "zazpi": 7,
+    "zortzi": 8,
+    "zortziko": 8,
+    "bederatzi": 9,
+    "hamar": 10,
+    "hamarreko": 10,
+    "hamabi": 12,
+    "hamabiko": 12,
+    "hamasei": 16,
+    "hamaseiko": 16
+  },
+  "by": [
+    "bider",
+    "x",
+    "-"
+  ],
+  "and": "eta",
+  "names": {
+    "brick": "adreilu",
+    "plate": "plaka",
+    "tile": "lauza"
+  },
+  "plain": "{a} bider {b}ko {kind} bat",
+  "plain_bare": "{a} bider {b}ko {kind}",
+  "item": "{name} {colour}",
+  "kinds": [
+    {
+      "words": [
+        "adreilu biribil",
+        "adreilu biribila",
+        "kono"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "plaka biribil",
+        "plaka biribila",
+        "plater"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "lauza biribil",
+        "lauza biribila"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "adreilu kurbatu",
+        "adreilu kurbatua",
+        "kurba"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "teila",
+        "teilak",
+        "adreilu inklinatu",
+        "adreilu inklinatua"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "ziri",
+        "ziria"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technic adreilu",
+        "technic adreilua"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "oinarri plaka",
+        "oinarria"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "adreilu",
+        "adreilua",
+        "adreiluak",
+        "blokea"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "plaka",
+        "plakak"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "lauza",
+        "lauzak",
+        "plaka leun",
+        "plaka leuna"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "habe",
+        "habea",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "ardatz",
+        "ardatza"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pin",
+        "pina",
+        "konektore"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "engranaje",
+        "engranajea"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "gurpil",
+        "gurpila"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "leiho",
+        "leihoa",
+        "ate",
+        "atea"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panel",
+        "panela"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "klip",
+        "klipa",
+        "pintza"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "gontz",
+        "gontza",
+        "bisagra"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "ardatz zulo",
+        "ardatz zuloa",
+        "gurutze zuloa"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "zulo",
+        "zuloa",
+        "zuloak"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "alboko koxkak",
+        "alboan koxkak",
+        "alboko koxka"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "arteka"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "heldulekua",
+        "barra"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "izkina"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "erdiko koxka"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "gazta"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "alderantzizko",
+        "buruz behera"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "koxka hutsa",
+        "koxka irekia"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "beltz",
+        "beltza"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "zuri",
+        "zuria"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "gris argi",
+        "gris argia"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "gris ilun",
+        "gris iluna"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "gris",
+        "grisa"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "gorri ilun",
+        "gorri iluna"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "gorri",
+        "gorria"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "hori",
+        "horia"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "urdin ilun",
+        "urdin iluna"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "urdin argi",
+        "urdin argia"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "urdin",
+        "urdina"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "berde ilun",
+        "berde iluna"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "harea berde"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "lima berde",
+        "lima"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "berde argi",
+        "berde argia"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "berde",
+        "berdea"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "laranja ilun",
+        "laranja iluna"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "laranja"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "marroi ilun",
+        "marroi iluna"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "marroi",
+        "marroia"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "beix ilun"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beix",
+        "harea"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "urre",
+        "urrezko",
+        "urrekara"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "zilar",
+        "zilarrezko",
+        "zilarkara"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "arrosa"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "more",
+        "morea"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turkesa"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "gorri garden",
+        "gorri gardena"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "urdin garden",
+        "urdin gardena"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "hori garden",
+        "hori gardena"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "laranja garden",
+        "laranja gardena"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "garden",
+        "gardena"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "lehena": 1,
+    "lehenengoa": 1,
+    "bigarrena": 2,
+    "hirugarrena": 3,
+    "laugarrena": 4,
+    "azkena": -1,
+    "azkenengoa": -1,
+    "zenbaki bat": 1,
+    "zenbaki bi": 2,
+    "zenbaki hiru": 3,
+    "zenbaki lau": 4
+  },
+  "slip": {
+    "lang": "eu",
+    "title": "Nire piezak",
+    "intro": "{count} pieza lortzeko – {date}. Idatzi elementu-zenbakia Pick a Brick-en bilatzailean.",
+    "brick": "Pieza",
+    "element": "Elementu-zenbakia",
+    "count": "Zenbat",
+    "got": "Badut",
+    "footer": "Piezak-ek Emkay-rentzat egina. Piezen datuak Rebrickable-tik. LEGO® LEGO Taldearen marka da."
+  }
+}

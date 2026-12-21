@@ -1,0 +1,7 @@
+(busca|troba|necessito|em falta|em cal|estic buscant) (un|una|el|la) (maó|maons|placa|plaques|rajola|rajoles|teula|peça de lego) {thing}
+(busca|troba|necessito|em falta|em cal|estic buscant) (maó|maons|placa|plaques|rajola|rajoles|teula|peça de lego) {thing}
+(busca|troba|necessito|em falta|em cal) (un|una) (maó|placa|rajola|teula) {thing} amb (un|una) {feature}
+(busca|troba|necessito|em falta|em cal) (un|una) (maó|placa|rajola|teula) {thing} amb {feature}
+(busca|troba|necessito|em falta|em cal) (maó|placa|rajola|teula) {thing} amb (un|una) {feature}
+(busca|troba|necessito|em falta|em cal) (maó|placa|rajola|teula) {thing} amb {feature}
+quina peça és (un|una) (maó|placa|rajola) {thing}

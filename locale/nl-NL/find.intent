@@ -1,0 +1,9 @@
+(zoek|vind|ik zoek|ik mis) (een|de|het) {thing} (steen|stenen|plaat|platen|tegel|tegels|dakpan|legosteen|legoonderdeel)
+(zoek|vind|ik zoek|ik mis) {thing} (steen|stenen|plaat|platen|tegel|tegels|dakpan|legosteen|legoonderdeel)
+ik heb (een|de) {thing} (steen|plaat|tegel|dakpan) nodig
+ik heb {thing} (steen|plaat|tegel|dakpan) nodig
+(zoek|vind|ik zoek|ik mis) een {thing} (steen|plaat|tegel|dakpan) met een {feature}
+(zoek|vind|ik zoek|ik mis) een {thing} (steen|plaat|tegel|dakpan) met {feature}
+(zoek|vind|ik zoek|ik mis) {thing} (steen|plaat|tegel|dakpan) met een {feature}
+(zoek|vind|ik zoek|ik mis) {thing} (steen|plaat|tegel|dakpan) met {feature}
+welk onderdeel is (een|de) {thing} (steen|plaat|tegel)

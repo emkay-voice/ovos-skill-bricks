@@ -1,0 +1,616 @@
+{
+  "numbers": {
+    "un": 1,
+    "uno": 1,
+    "una": 1,
+    "due": 2,
+    "tre": 3,
+    "quattro": 4,
+    "cinque": 5,
+    "sei": 6,
+    "sette": 7,
+    "otto": 8,
+    "nove": 9,
+    "dieci": 10,
+    "dodici": 12,
+    "sedici": 16
+  },
+  "by": [
+    "per",
+    "x",
+    "-"
+  ],
+  "and": "e",
+  "names": {
+    "brick": "mattoncino",
+    "plate": "piastra",
+    "tile": "piastrella"
+  },
+  "plain": {
+    "brick": "un {kind} {a} per {b}",
+    "plate": "una {kind} {a} per {b}",
+    "tile": "una {kind} {a} per {b}"
+  },
+  "plain_bare": "{kind} {a} per {b}",
+  "item": "{name} {colour}",
+  "kinds": [
+    {
+      "words": [
+        "mattoncino tondo",
+        "mattoncini tondi",
+        "cono"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "piastra tonda",
+        "piastre tonde",
+        "parabola"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "piastrella tonda",
+        "piastrelle tonde"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "mattoncino curvo",
+        "tegola curva",
+        "curva"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "tegola",
+        "tegole",
+        "mattoncino inclinato",
+        "spiovente"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "cuneo",
+        "piastra a cuneo"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "mattoncino technic"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "base",
+        "piastra base"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "mattoncino",
+        "mattoncini",
+        "mattone"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "piastra",
+        "piastre",
+        "piastrina"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "piastrella",
+        "piastrelle",
+        "piastra liscia"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "trave",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "asse"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "perno",
+        "connettore"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "ingranaggio"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "ruota",
+        "pneumatico"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "finestra",
+        "porta"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "pannello"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "pinza"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "cerniera"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "foro per asse",
+        "foro a croce"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "foro",
+        "fori",
+        "buco"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "bottoncini sul lato",
+        "bottoncino sul lato",
+        "bottoncini laterali"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "scanalatura"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "maniglia",
+        "barra"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "angolo"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "bottoncino centrale"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "formaggio"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "rovesciato",
+        "rovesciata",
+        "capovolto"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "bottoncino cavo",
+        "bottoncino aperto"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "nero",
+        "nera",
+        "neri"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "bianco",
+        "bianca",
+        "bianchi"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "grigio chiaro"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "grigio scuro"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grigio",
+        "grigia",
+        "grigi"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "rosso scuro"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "rosso",
+        "rossa",
+        "rossi"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "giallo",
+        "gialla",
+        "gialli"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "blu scuro"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "azzurro",
+        "azzurra",
+        "celeste"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blu"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "verde scuro"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "verde sabbia"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "verde lime",
+        "lime"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "verde chiaro"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "verde",
+        "verdi"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "arancione scuro"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "arancione",
+        "arancio"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "marrone scuro"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "marrone",
+        "marroni"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "beige scuro"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "sabbia"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "oro",
+        "dorato",
+        "dorata"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "argento",
+        "argentato",
+        "argentata"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rosa"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "viola"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turchese"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "rosso trasparente"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "blu trasparente"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "giallo trasparente"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "arancione trasparente"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "trasparente",
+        "trasparenti"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "primo": 1,
+    "prima": 1,
+    "secondo": 2,
+    "seconda": 2,
+    "terzo": 3,
+    "terza": 3,
+    "quarto": 4,
+    "quarta": 4,
+    "ultimo": -1,
+    "ultima": -1,
+    "numero uno": 1,
+    "numero due": 2,
+    "numero tre": 3,
+    "numero quattro": 4
+  },
+  "slip": {
+    "lang": "it",
+    "title": "I miei mattoncini",
+    "intro": "{count} mattoncini da procurare – {date}. Scrivi il numero di elemento nella ricerca di Pick a Brick.",
+    "brick": "Mattoncino",
+    "element": "Numero di elemento",
+    "count": "Quanti",
+    "got": "Ce l'ho",
+    "footer": "Fatto da Mattoncini per Emkay. Dati dei mattoncini da Rebrickable. LEGO® è un marchio del Gruppo LEGO."
+  }
+}

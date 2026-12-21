@@ -1,0 +1,22 @@
+{"utterance": "zoek een rode twee bij vier steen", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "ik heb een rode twee bij vier steen nodig", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "wat is onderdeel nummer 3001", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "vertel me over onderdeel nummer 3001", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "wat is element nummer 300121", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "zoek element nummer 300121 op", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "in welke kleuren bestaat onderdeel nummer 3023", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "welke kleuren heeft onderdeel nummer 3023", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "welke sets hebben onderdeel nummer 3001", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "in welke sets zit onderdeel nummer 3001", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "hoeveel onderdelen heeft lego set nummer 10266", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "vertel me over lego set nummer 10266", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "zet hem op mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "schrijf hem op mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "haal hem van mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "verwijder hem van mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "wat staat er op mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "laat mijn stenenlijst zien", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "leeg mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "begin een nieuwe stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "print mijn stenenlijst", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "maak een bestelbriefje", "lang": "nl-NL", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

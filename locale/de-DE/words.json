@@ -1,0 +1,663 @@
+{
+  "numbers": {
+    "eins": 1,
+    "ein": 1,
+    "eine": 1,
+    "zwei": 2,
+    "drei": 3,
+    "vier": 4,
+    "fünf": 5,
+    "sechs": 6,
+    "sieben": 7,
+    "acht": 8,
+    "neun": 9,
+    "zehn": 10,
+    "zwölf": 12,
+    "sechzehn": 16
+  },
+  "by": [
+    "mal",
+    "x",
+    "auf",
+    "-"
+  ],
+  "and": "und",
+  "names": {
+    "brick": "Stein",
+    "plate": "Platte",
+    "tile": "Fliese"
+  },
+  "plain": {
+    "brick": "ein {a} mal {b} {kind}",
+    "plate": "eine {a} mal {b} {kind}",
+    "tile": "eine {a} mal {b} {kind}"
+  },
+  "plain_bare": "{a} mal {b} {kind}",
+  "item": "{name} in {colour}",
+  "kinds": [
+    {
+      "words": [
+        "runder stein",
+        "runden stein",
+        "runde steine",
+        "rundstein",
+        "kegel"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "runde platte",
+        "runden platte",
+        "runde platten",
+        "schale"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "runde fliese",
+        "runden fliese",
+        "runde fliesen"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "gebogener stein",
+        "gebogenen stein",
+        "bogenstein",
+        "bogen"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "dachstein",
+        "dachsteine",
+        "schrägstein",
+        "schrägsteine"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "keil",
+        "keilplatte"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technic-stein",
+        "technicstein",
+        "technic stein"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "grundplatte",
+        "bauplatte"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "stein",
+        "steine",
+        "baustein",
+        "bausteine",
+        "legostein"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "platte",
+        "platten"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "fliese",
+        "fliesen",
+        "glatte platte"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "liftarm",
+        "balken"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "achse"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pin",
+        "verbinder"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "zahnrad"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "rad",
+        "reifen"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "fenster",
+        "tür"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "paneel"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "klammer"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "scharnier"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "achsloch",
+        "kreuzloch"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "loch",
+        "löcher",
+        "löchern"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "noppen an der seite",
+        "noppe an der seite",
+        "seitlichen noppen",
+        "seitliche noppen"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "rille"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "griff",
+        "stange"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "ecke"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "mittelnoppe"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "käse",
+        "käsestein"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "umgedreht",
+        "invertiert"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "offene noppe",
+        "hohle noppe"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "schwarz",
+        "schwarzen",
+        "schwarze",
+        "schwarzer"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "weiß",
+        "weißen",
+        "weiße",
+        "weißer"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "hellgrau",
+        "hellgrauen",
+        "hellgraue",
+        "hellgrauer"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "dunkelgrau",
+        "dunkelgrauen",
+        "dunkelgraue",
+        "dunkelgrauer"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grau",
+        "grauen",
+        "graue",
+        "grauer"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "dunkelrot",
+        "dunkelroten",
+        "dunkelrote"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "rot",
+        "roten",
+        "rote",
+        "roter"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "gelb",
+        "gelben",
+        "gelbe",
+        "gelber"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "dunkelblau",
+        "dunkelblauen",
+        "dunkelblaue"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "hellblau",
+        "hellblauen",
+        "hellblaue",
+        "azurblau"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blau",
+        "blauen",
+        "blaue",
+        "blauer"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "dunkelgrün",
+        "dunkelgrünen",
+        "dunkelgrüne"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "sandgrün"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "limettengrün",
+        "limette"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "hellgrün",
+        "hellgrünen",
+        "hellgrüne"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "grün",
+        "grünen",
+        "grüne",
+        "grüner"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "dunkelorange"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "orange",
+        "orangen",
+        "orangene"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "dunkelbraun",
+        "dunkelbraunen"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "braun",
+        "braunen",
+        "braune",
+        "rotbraun"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "dunkelbeige"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "sandfarben"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "gold",
+        "goldenen",
+        "goldene"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "silber",
+        "silbernen",
+        "silberne"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rosa",
+        "pink"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "lila",
+        "violett"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "türkis"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "transparent rot",
+        "durchsichtig rot"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "transparent blau",
+        "durchsichtig blau"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "transparent gelb",
+        "durchsichtig gelb"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "transparent orange",
+        "durchsichtig orange"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "transparent",
+        "durchsichtig",
+        "durchsichtigen",
+        "klar"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "erste": 1,
+    "ersten": 1,
+    "zweite": 2,
+    "zweiten": 2,
+    "dritte": 3,
+    "dritten": 3,
+    "vierte": 4,
+    "vierten": 4,
+    "letzte": -1,
+    "letzten": -1,
+    "nummer eins": 1,
+    "nummer zwei": 2,
+    "nummer drei": 3,
+    "nummer vier": 4
+  },
+  "slip": {
+    "lang": "de",
+    "title": "Meine Steine",
+    "intro": "{count} Steine zu besorgen – {date}. Gib die Elementnummer in die Suche von Pick a Brick ein.",
+    "brick": "Stein",
+    "element": "Elementnummer",
+    "count": "Anzahl",
+    "got": "Habe ich",
+    "footer": "Gemacht von Steine für Emkay. Steindaten von Rebrickable. LEGO® ist eine Marke der LEGO Gruppe."
+  }
+}

@@ -1,0 +1,7 @@
+(procure|encontre|preciso de|estou procurando|está faltando) (um|uma|o|a) (tijolo|tijolos|placa|placas|ladrilho|ladrilhos|telha|peça lego) {thing}
+(procure|encontre|preciso de|estou procurando|está faltando) (tijolo|tijolos|placa|placas|ladrilho|ladrilhos|telha|peça lego) {thing}
+(procure|encontre|preciso de|estou procurando) (um|uma) (tijolo|placa|ladrilho|telha) {thing} com (um|uma) {feature}
+(procure|encontre|preciso de|estou procurando) (um|uma) (tijolo|placa|ladrilho|telha) {thing} com {feature}
+(procure|encontre|preciso de|estou procurando) (tijolo|placa|ladrilho|telha) {thing} com (um|uma) {feature}
+(procure|encontre|preciso de|estou procurando) (tijolo|placa|ladrilho|telha) {thing} com {feature}
+que peça é (um|uma) (tijolo|placa|ladrilho) {thing}

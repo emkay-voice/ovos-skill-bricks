@@ -321,9 +321,9 @@ class BricksSkill(OVOSSkill):
     # ---- my brick list --------------------------------------------------------
 
     def _line_text(self, line, spoken=False):
-        """"4 × rød 2 gange 4 klods" on the screen; said without the ×."""
+        """A line of the list: "4 × rød 2 gange 4 klods" on the screen, said without the ×."""
         name = words.part_name(line["name"], self.words, bare=True)
-        return f"{line['count']}{'' if spoken else ' ×'} {self._colour(line['color'])} {name}"
+        return f"{line['count']}{'' if spoken else ' ×'} {words.item(self._colour(line['color']), name, self.words)}"
 
     @intent_handler("add.intent")
     def handle_add(self, message):

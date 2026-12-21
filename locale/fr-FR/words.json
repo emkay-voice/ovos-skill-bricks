@@ -1,0 +1,616 @@
+{
+  "numbers": {
+    "un": 1,
+    "une": 1,
+    "deux": 2,
+    "trois": 3,
+    "quatre": 4,
+    "cinq": 5,
+    "six": 6,
+    "sept": 7,
+    "huit": 8,
+    "neuf": 9,
+    "dix": 10,
+    "douze": 12,
+    "seize": 16
+  },
+  "by": [
+    "par",
+    "x",
+    "sur",
+    "fois",
+    "-"
+  ],
+  "and": "et",
+  "names": {
+    "brick": "brique",
+    "plate": "plaque",
+    "tile": "tuile"
+  },
+  "plain": "une {kind} {a} par {b}",
+  "plain_bare": "{kind} {a} par {b}",
+  "item": "{name} {colour}",
+  "kinds": [
+    {
+      "words": [
+        "brique ronde",
+        "briques rondes",
+        "cône"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "plaque ronde",
+        "plaques rondes",
+        "parabole"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "tuile ronde",
+        "tuiles rondes"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "brique incurvée",
+        "pente incurvée",
+        "courbe"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "pente",
+        "pentes",
+        "brique inclinée",
+        "tuile de toit"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "biseau",
+        "plaque biseautée"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "brique technic"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "plaque de base"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "brique",
+        "briques"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "plaque",
+        "plaques"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "tuile",
+        "tuiles",
+        "plaque lisse"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "poutre",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "axe"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "goupille",
+        "connecteur"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "engrenage",
+        "roue dentée"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "roue",
+        "pneu"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "fenêtre",
+        "porte"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panneau"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "pince"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "charnière"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "trou d'axe",
+        "trou en croix"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "trou",
+        "trous"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "tenons sur le côté",
+        "tenon sur le côté",
+        "tenons latéraux"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "rainure"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "poignée",
+        "barre"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "coin",
+        "angle"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "tenon central"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "fromage"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "inversée",
+        "inversé",
+        "à l'envers"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "tenon creux",
+        "tenon ouvert"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "blanc",
+        "blanche",
+        "blancs",
+        "blanches"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "gris clair"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "gris foncé"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "gris",
+        "grise",
+        "grises"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "rouge foncé"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "rouge",
+        "rouges"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "jaune",
+        "jaunes"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "bleu foncé"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "bleu clair",
+        "azur"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "bleu",
+        "bleue",
+        "bleus",
+        "bleues"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "vert foncé"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "vert sable"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "vert citron",
+        "citron vert"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "vert clair"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "vert",
+        "verte",
+        "verts",
+        "vertes"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "orange foncé"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "orange"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "marron foncé",
+        "brun foncé"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "marron",
+        "brun",
+        "brune"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "beige foncé"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "sable"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "doré",
+        "dorée",
+        "or"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "argenté",
+        "argentée",
+        "argent"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rose"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "violet",
+        "violette"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turquoise"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "rouge transparent"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "bleu transparent"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "jaune transparent"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "orange transparent"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "transparent",
+        "transparente"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "première": 1,
+    "premier": 1,
+    "deuxième": 2,
+    "seconde": 2,
+    "second": 2,
+    "troisième": 3,
+    "quatrième": 4,
+    "dernière": -1,
+    "dernier": -1,
+    "numéro un": 1,
+    "numéro deux": 2,
+    "numéro trois": 3,
+    "numéro quatre": 4
+  },
+  "slip": {
+    "lang": "fr",
+    "title": "Mes briques",
+    "intro": "{count} briques à trouver – {date}. Tape le numéro d'élément dans la recherche de Pick a Brick.",
+    "brick": "Brique",
+    "element": "Numéro d'élément",
+    "count": "Combien",
+    "got": "Je l'ai",
+    "footer": "Fait par Briques pour Emkay. Données des briques : Rebrickable. LEGO® est une marque du Groupe LEGO."
+  }
+}

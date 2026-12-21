@@ -1,0 +1,7 @@
+(hitta|jag behöver|jag letar efter|jag saknar) (en|ett|den) {thing} (kloss|klossar|platta|plattor|slät platta|takkloss|legokloss|legodel)
+(hitta|jag behöver|jag letar efter|jag saknar) {thing} (kloss|klossar|platta|plattor|slät platta|takkloss|legokloss|legodel)
+(hitta|jag behöver|jag letar efter|jag saknar) (en|ett) {thing} (kloss|platta|takkloss) med (en|ett) {feature}
+(hitta|jag behöver|jag letar efter|jag saknar) (en|ett) {thing} (kloss|platta|takkloss) med {feature}
+(hitta|jag behöver|jag letar efter|jag saknar) {thing} (kloss|platta|takkloss) med (en|ett) {feature}
+(hitta|jag behöver|jag letar efter|jag saknar) {thing} (kloss|platta|takkloss) med {feature}
+vilken (del|kloss) är (en|ett) {thing} (kloss|platta)

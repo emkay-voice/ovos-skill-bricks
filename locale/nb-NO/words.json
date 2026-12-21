@@ -1,0 +1,624 @@
+{
+  "numbers": {
+    "en": 1,
+    "ett": 1,
+    "én": 1,
+    "to": 2,
+    "tre": 3,
+    "fire": 4,
+    "fem": 5,
+    "seks": 6,
+    "sju": 7,
+    "syv": 7,
+    "åtte": 8,
+    "ni": 9,
+    "ti": 10,
+    "tolv": 12,
+    "seksten": 16
+  },
+  "by": [
+    "ganger",
+    "x",
+    "-",
+    "på"
+  ],
+  "and": "og",
+  "names": {
+    "brick": "kloss",
+    "plate": "plate",
+    "tile": "flis"
+  },
+  "plain": "en {a} ganger {b} {kind}",
+  "plain_bare": "{a} ganger {b} {kind}",
+  "item": "{colour} {name}",
+  "kinds": [
+    {
+      "words": [
+        "rund kloss",
+        "runde klosser",
+        "kjegle"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "rund plate",
+        "runde plater",
+        "skål"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "rund flis",
+        "runde fliser"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "buet kloss",
+        "bue"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "takstein",
+        "skråkloss",
+        "skrå kloss"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "kile",
+        "kileplate"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technickloss",
+        "technic-kloss",
+        "technic kloss"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "byggeplate",
+        "bunnplate"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "kloss",
+        "klosser",
+        "klossen",
+        "legokloss"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "plate",
+        "plater",
+        "plata",
+        "platen"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "flis",
+        "fliser",
+        "glatt plate"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "bjelke",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "aksel"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pinne",
+        "technicpinne"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "tannhjul"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "hjul",
+        "dekk"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "vindu",
+        "dør"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panel"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "klips",
+        "klemme"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "hengsel"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "akselhull",
+        "krysshull"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "hull"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "knotter på siden",
+        "knott på siden",
+        "sideknott",
+        "sideknotter"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "rille",
+        "spor"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "håndtak",
+        "stang"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "hjørne"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "midtknott"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "ost",
+        "osteblokk"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "omvendt",
+        "opp ned"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "hul knott",
+        "åpen knott"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "svart",
+        "svarte"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "hvit",
+        "hvite",
+        "hvitt"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "lysegrå",
+        "lys grå"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "mørkegrå",
+        "mørk grå"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grå"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "mørkerød",
+        "mørkerøde",
+        "mørk rød"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "rød",
+        "røde",
+        "rødt"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "gul",
+        "gule",
+        "gult"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "mørkeblå",
+        "mørk blå"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "lyseblå",
+        "lys blå",
+        "asurblå"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blå",
+        "blått"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "mørkegrønn",
+        "mørkegrønne",
+        "mørk grønn"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "sandgrønn"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "limegrønn",
+        "lime"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "lysegrønn",
+        "lysegrønne",
+        "lys grønn"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "grønn",
+        "grønne",
+        "grønt"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "mørk oransje"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "oransje"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "mørkebrun",
+        "mørk brun"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "brun",
+        "brune",
+        "rødbrun"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "mørk beige"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "sandfarget"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "gull",
+        "gullfarget"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "sølv",
+        "sølvfarget"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "rosa",
+        "lyserød"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "lilla"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turkis"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "gjennomsiktig rød",
+        "gjennomsiktige røde"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "gjennomsiktig blå",
+        "gjennomsiktige blå"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "gjennomsiktig gul",
+        "gjennomsiktige gule"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "gjennomsiktig oransje"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "gjennomsiktig",
+        "gjennomsiktige",
+        "klar"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "første": 1,
+    "andre": 2,
+    "tredje": 3,
+    "fjerde": 4,
+    "siste": -1,
+    "nummer en": 1,
+    "nummer én": 1,
+    "nummer to": 2,
+    "nummer tre": 3,
+    "nummer fire": 4
+  },
+  "slip": {
+    "lang": "nb",
+    "title": "Klossene mine",
+    "intro": "{count} klosser å skaffe – {date}. Skriv elementnummeret i søkefeltet i Pick a Brick.",
+    "brick": "Kloss",
+    "element": "Elementnummer",
+    "count": "Antall",
+    "got": "Har den",
+    "footer": "Laget av Klosser for Emkay. Klossdata fra Rebrickable. LEGO® er et varemerke som tilhører LEGO-konsernet."
+  }
+}

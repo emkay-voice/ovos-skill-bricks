@@ -1,0 +1,7 @@
+(trova|mi serve|cerco|mi manca|sto cercando) (un|una|il|la) (mattoncino|mattoncini|piastra|piastre|piastrella|piastrelle|tegola|pezzo lego) {thing}
+(trova|mi serve|cerco|mi manca|sto cercando) (mattoncino|mattoncini|piastra|piastre|piastrella|piastrelle|tegola|pezzo lego) {thing}
+(trova|mi serve|cerco|mi manca|sto cercando) (un|una) (mattoncino|piastra|piastrella|tegola) {thing} con (un|una) {feature}
+(trova|mi serve|cerco|mi manca|sto cercando) (un|una) (mattoncino|piastra|piastrella|tegola) {thing} con {feature}
+(trova|mi serve|cerco|mi manca|sto cercando) (mattoncino|piastra|piastrella|tegola) {thing} con (un|una) {feature}
+(trova|mi serve|cerco|mi manca|sto cercando) (mattoncino|piastra|piastrella|tegola) {thing} con {feature}
+quale pezzo è (un|una) (mattoncino|piastra|piastrella) {thing}

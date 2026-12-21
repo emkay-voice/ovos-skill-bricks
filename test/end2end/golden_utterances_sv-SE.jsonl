@@ -1,0 +1,22 @@
+{"utterance": "hitta en röd två gånger fyra kloss", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "hitta en röd två gånger fyra kloss med en clips", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent", "machine_generated": true}
+{"utterance": "vad är del nummer 3001", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "berätta för mig om del nummer 3001", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent", "machine_generated": true}
+{"utterance": "vad är element nummer 300121", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "slå upp element nummer 300121", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent", "machine_generated": true}
+{"utterance": "vilka färger finns del nummer 3023 i", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "i vilka färger finns del nummer 3023", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent", "machine_generated": true}
+{"utterance": "vilka set har del nummer 3001", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "vilka set är del nummer 3001 med i", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent", "machine_generated": true}
+{"utterance": "hur många delar finns det i lego set nummer 10266", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "berätta för mig om lego set nummer 10266", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent", "machine_generated": true}
+{"utterance": "sätt den på min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "jag behöver 4 av dem", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent", "machine_generated": true}
+{"utterance": "ta bort den från min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "stryk den från min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent", "machine_generated": true}
+{"utterance": "vad står det på min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "visa min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent", "machine_generated": true}
+{"utterance": "töm min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "börja en ny klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent", "machine_generated": true}
+{"utterance": "skriv ut min klosslista", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}
+{"utterance": "gör en beställningslapp", "lang": "sv-SE", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent", "machine_generated": true}

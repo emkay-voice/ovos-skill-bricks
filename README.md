@@ -66,12 +66,23 @@ part in that colour.
 
 ## Languages
 
-English and Danish so far; Emkay's other languages follow
-([#3](https://github.com/emkay-voice/ovos-skill-bricks/issues/3)).
+All of Emkay's languages: Catalan, Danish, Dutch, English, French, Galician,
+German, Italian, Norwegian, Portuguese (Brazil and Portugal), Basque, Spanish
+and Swedish. English and Danish are written by hand; the others are machine
+translated and not yet read through by native speakers – corrections are very
+welcome, through [OVOS Localize](https://openvoiceos.github.io/ovos-localize/)
+or as an issue here.
+
+Each language has its own words for bricks in
+[`locale/<lang>/words.json`](https://github.com/emkay-voice/ovos-skill-bricks/blob/main/locale/en-US/words.json):
+the kinds of parts ("klods", "Stein", "brique"), sizes ("two by four", "zwei
+mal vier", "bi bider lauko"), colours with their forms ("rot", "roten",
+"rote") and features ("with a clip"). That's where most of a language's
+quality lies.
 
 Part names in Rebrickable are English. Plain bricks, plates and tiles are said
-in the user's language ("en 2 gange 4 klods"), colours too; other parts keep
-their English name, and the screen always shows it.
+in the user's language ("en 2 gange 4 klods", "ein 2 mal 4 Stein"), colours
+too; other parts keep their English name, and the screen always shows it.
 
 ## Category
 **Productivity**

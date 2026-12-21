@@ -1,0 +1,613 @@
+{
+  "numbers": {
+    "een": 1,
+    "één": 1,
+    "twee": 2,
+    "drie": 3,
+    "vier": 4,
+    "vijf": 5,
+    "zes": 6,
+    "zeven": 7,
+    "acht": 8,
+    "negen": 9,
+    "tien": 10,
+    "twaalf": 12,
+    "zestien": 16
+  },
+  "by": [
+    "bij",
+    "x",
+    "keer",
+    "op",
+    "-"
+  ],
+  "and": "en",
+  "names": {
+    "brick": "steen",
+    "plate": "plaat",
+    "tile": "tegel"
+  },
+  "plain": "een {a} bij {b} {kind}",
+  "plain_bare": "{a} bij {b} {kind}",
+  "item": "{name} in {colour}",
+  "kinds": [
+    {
+      "words": [
+        "ronde steen",
+        "ronde stenen",
+        "kegel"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "ronde plaat",
+        "ronde platen",
+        "schotel"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "ronde tegel",
+        "ronde tegels"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "gebogen steen",
+        "boog"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "dakpan",
+        "dakpannen",
+        "schuine steen"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "wig",
+        "wigplaat"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technicsteen",
+        "technic steen"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "bouwplaat",
+        "grondplaat"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "steen",
+        "stenen",
+        "blokje",
+        "legosteen"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "plaat",
+        "platen",
+        "plaatje"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "tegel",
+        "tegels",
+        "gladde plaat"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "balk",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "as"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pin",
+        "pen"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "tandwiel"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "wiel",
+        "band"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "raam",
+        "deur"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "paneel"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "klem"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "scharnier"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "asgat",
+        "kruisgat"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "gat",
+        "gaten"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "noppen aan de zijkant",
+        "nop aan de zijkant",
+        "zijnoppen"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "groef"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "handvat",
+        "stang"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "hoek"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "middennop"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "kaas"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "omgekeerd",
+        "ondersteboven"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "holle nop",
+        "open nop"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "zwart",
+        "zwarte"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "wit",
+        "witte"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "lichtgrijs",
+        "lichtgrijze"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "donkergrijs",
+        "donkergrijze"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grijs",
+        "grijze"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "donkerrood",
+        "donkerrode"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "rood",
+        "rode"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "geel",
+        "gele"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "donkerblauw",
+        "donkerblauwe"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "lichtblauw",
+        "lichtblauwe",
+        "azuurblauw"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blauw",
+        "blauwe"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "donkergroen",
+        "donkergroene"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "zandgroen"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "limoengroen",
+        "lime"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "lichtgroen",
+        "lichtgroene"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "groen",
+        "groene"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "donkeroranje"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "oranje"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "donkerbruin",
+        "donkerbruine"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "bruin",
+        "bruine",
+        "roodbruin"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "donkerbeige"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "beige",
+        "zandkleurig"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "goud",
+        "gouden"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "zilver",
+        "zilveren"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "roze"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "paars",
+        "paarse"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turquoise"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "doorzichtig rood",
+        "doorzichtige rode"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "doorzichtig blauw",
+        "doorzichtige blauwe"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "doorzichtig geel",
+        "doorzichtige gele"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "doorzichtig oranje"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "doorzichtig",
+        "doorzichtige",
+        "transparant"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "eerste": 1,
+    "tweede": 2,
+    "derde": 3,
+    "vierde": 4,
+    "laatste": -1,
+    "nummer een": 1,
+    "nummer één": 1,
+    "nummer twee": 2,
+    "nummer drie": 3,
+    "nummer vier": 4
+  },
+  "slip": {
+    "lang": "nl",
+    "title": "Mijn stenen",
+    "intro": "{count} stenen om te halen – {date}. Typ het elementnummer in de zoekbalk van Pick a Brick.",
+    "brick": "Steen",
+    "element": "Elementnummer",
+    "count": "Aantal",
+    "got": "Heb ik",
+    "footer": "Gemaakt door Stenen voor Emkay. Stenendata van Rebrickable. LEGO® is een merk van de LEGO Groep."
+  }
+}

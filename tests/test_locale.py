@@ -30,7 +30,12 @@ def test_words_have_every_part():
     for lang in LANGS:
         words = json.loads((ROOT / "locale" / lang / "words.json").read_text(encoding="utf-8"))
         assert set(words) == keys, lang
-        assert "{a}" in words["plain"] and "{b}" in words["plain"] and "{kind}" in words["plain"]
+        for key in ("plain", "plain_bare"):
+            templates = words[key].values() if isinstance(words[key], dict) else [words[key]]
+            for template in templates:
+                assert "{a}" in template and "{b}" in template and "{kind}" in template, (lang, key)
+        assert "{colour}" in words["item"] and "{name}" in words["item"], lang
+        assert set(words["slip"]) == {"lang", "title", "intro", "brick", "element", "count", "got", "footer"}, lang
 
 
 def test_skill_json():

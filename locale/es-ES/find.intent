@@ -1,0 +1,7 @@
+(busca|encuentra|necesito|me falta|estoy buscando) (un|una|el|la) (ladrillo|ladrillos|placa|placas|baldosa|baldosas|pendiente|pieza de lego) {thing}
+(busca|encuentra|necesito|me falta|estoy buscando) (ladrillo|ladrillos|placa|placas|baldosa|baldosas|pendiente|pieza de lego) {thing}
+(busca|encuentra|necesito|me falta|estoy buscando) (un|una) (ladrillo|placa|baldosa|pendiente) {thing} con (un|una) {feature}
+(busca|encuentra|necesito|me falta|estoy buscando) (un|una) (ladrillo|placa|baldosa|pendiente) {thing} con {feature}
+(busca|encuentra|necesito|me falta|estoy buscando) (ladrillo|placa|baldosa|pendiente) {thing} con (un|una) {feature}
+(busca|encuentra|necesito|me falta|estoy buscando) (ladrillo|placa|baldosa|pendiente) {thing} con {feature}
+qué pieza es (un|una) (ladrillo|placa|baldosa) {thing}

@@ -1,0 +1,7 @@
+(finn|jeg trenger|jeg leter etter|jeg mangler) (en|et|den) {thing} (kloss|klosser|plate|plater|flis|fliser|takstein|legokloss|legodel)
+(finn|jeg trenger|jeg leter etter|jeg mangler) {thing} (kloss|klosser|plate|plater|flis|fliser|takstein|legokloss|legodel)
+(finn|jeg trenger|jeg leter etter|jeg mangler) (en|et) {thing} (kloss|plate|flis|takstein) med (en|et) {feature}
+(finn|jeg trenger|jeg leter etter|jeg mangler) (en|et) {thing} (kloss|plate|flis|takstein) med {feature}
+(finn|jeg trenger|jeg leter etter|jeg mangler) {thing} (kloss|plate|flis|takstein) med (en|et) {feature}
+(finn|jeg trenger|jeg leter etter|jeg mangler) {thing} (kloss|plate|flis|takstein) med {feature}
+hvilken (del|kloss) er (en|et) {thing} (kloss|plate|flis)

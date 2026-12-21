@@ -1,0 +1,620 @@
+{
+  "numbers": {
+    "um": 1,
+    "uma": 1,
+    "dois": 2,
+    "duas": 2,
+    "três": 3,
+    "quatro": 4,
+    "cinco": 5,
+    "seis": 6,
+    "sete": 7,
+    "oito": 8,
+    "nove": 9,
+    "dez": 10,
+    "doze": 12,
+    "dezesseis": 16
+  },
+  "by": [
+    "por",
+    "x",
+    "-"
+  ],
+  "and": "e",
+  "names": {
+    "brick": "tijolo",
+    "plate": "placa",
+    "tile": "ladrilho"
+  },
+  "plain": {
+    "brick": "um {kind} de {a} por {b}",
+    "plate": "uma {kind} de {a} por {b}",
+    "tile": "um {kind} de {a} por {b}"
+  },
+  "plain_bare": "{kind} de {a} por {b}",
+  "item": "{name} {colour}",
+  "kinds": [
+    {
+      "words": [
+        "tijolo redondo",
+        "tijolos redondos",
+        "cone"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "placa redonda",
+        "placas redondas",
+        "prato"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "ladrilho redondo",
+        "ladrilhos redondos"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "tijolo curvo",
+        "telha curva",
+        "curva"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "telha",
+        "telhas",
+        "tijolo inclinado"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "cunha",
+        "placa em cunha"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "tijolo technic"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "placa de base",
+        "base"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "tijolo",
+        "tijolos",
+        "bloco"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "placa",
+        "placas"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "ladrilho",
+        "ladrilhos",
+        "placa lisa"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "viga",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "eixo"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pino",
+        "conector"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "engrenagem",
+        "roda dentada"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "roda",
+        "pneu"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "janela",
+        "porta"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "painel"
+      ],
+      "categories": [
+        23
+      ]
+    }
+  ],
+  "features": [
+    {
+      "words": [
+        "clip",
+        "pinça"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "dobradiça"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "furo de eixo",
+        "furo em cruz"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "furo",
+        "furos",
+        "buraco"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "pinos de lado",
+        "pino de lado",
+        "pinos laterais"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "ranhura"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "pega",
+        "barra"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "canto"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "pino central"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "queijo"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "invertida",
+        "invertido",
+        "ao contrário"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "pino oco",
+        "pino aberto"
+      ],
+      "name": "open stud"
+    }
+  ],
+  "colors": [
+    {
+      "words": [
+        "preto",
+        "preta",
+        "pretos"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "branco",
+        "branca",
+        "brancos"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "cinza claro",
+        "cinza claro"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "cinza escuro",
+        "cinza escuro"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "cinza",
+        "cinzento",
+        "cinzenta"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "vermelho escuro"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "vermelho",
+        "vermelha",
+        "vermelhos"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "amarelo",
+        "amarela",
+        "amarelos"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "azul escuro"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "azul claro",
+        "azul celeste"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "azul",
+        "azuis"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "verde escuro"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "verde areia"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "verde lima",
+        "lima"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "verde claro"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "verde",
+        "verdes"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "laranja escuro"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "laranja"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "marrom escuro",
+        "castanho escuro"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "marrom",
+        "castanho"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "bege escuro"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "bege",
+        "areia"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "dourado",
+        "dourada",
+        "ouro"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "prateado",
+        "prateada",
+        "prata"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "cor de rosa",
+        "rosa"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "roxo",
+        "roxa",
+        "violeta"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turquesa"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "vermelho transparente"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "azul transparente"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "amarelo transparente"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "laranja transparente"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "transparente",
+        "transparentes"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "primeira": 1,
+    "primeiro": 1,
+    "segunda": 2,
+    "segundo": 2,
+    "terceira": 3,
+    "terceiro": 3,
+    "quarta": 4,
+    "quarto": 4,
+    "última": -1,
+    "último": -1,
+    "número um": 1,
+    "número dois": 2,
+    "número três": 3,
+    "número quatro": 4
+  },
+  "slip": {
+    "lang": "pt-BR",
+    "title": "Minhas peças",
+    "intro": "{count} peças para conseguir – {date}. Digite o número do elemento na busca do Pick a Brick.",
+    "brick": "Peça",
+    "element": "Número do elemento",
+    "count": "Quantas",
+    "got": "Já tenho",
+    "footer": "Feito por Peças para o Emkay. Dados das peças do Rebrickable. LEGO® é uma marca do Grupo LEGO."
+  }
+}

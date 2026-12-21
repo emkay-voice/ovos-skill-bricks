@@ -60,3 +60,12 @@ def test_count():
     assert words.count("i need four of those", words.load("en-US")) == 4
     assert words.count("put it on my brick list", words.load("en-US")) == 1
     assert words.count("jeg skal bruge 6 af dem", words.load("da-DK")) == 6
+
+
+def test_german_names_and_order():
+    de = words.load("de-DE")
+    assert words.part_name("Brick 2 x 4", de) == "ein 2 mal 4 Stein"
+    assert words.part_name("Plate 1 x 2", de) == "eine 1 mal 2 Platte"
+    assert words.item("rot", words.part_name("Brick 2 x 4", de, bare=True), de) == "2 mal 4 Stein in rot"
+    assert words.describe("ich brauche einen roten zwei mal vier stein", de) == {
+        "size": [2, 4], "height": None, "colors": [4], "categories": [11, 5]}

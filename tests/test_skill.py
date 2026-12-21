@@ -83,3 +83,18 @@ def test_offline(skill, web):
     web.down = True
     skill.handle_part(said(skill, "what is part 3001"))
     assert names(skill) == ["offline"]
+
+
+import json
+import pytest
+from conftest import LANGS, ROOT
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_a_red_two_by_four_in_every_language(skill, lang):
+    """Each language's first example is "I need a red two by four brick" in that language."""
+    example = json.loads((ROOT / "locale" / lang / "skill.json").read_text(encoding="utf-8"))["examples"][0]
+    skill.handle_find(said(skill, example, lang))
+    name, data = skill.said[0]
+    assert name == "found", (lang, example, skill.said)
+    assert data["element"] == "3 0 0 1 2 1"

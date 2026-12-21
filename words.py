@@ -76,8 +76,17 @@ def part_name(name, words, bare=False):
     m = NAME.match(name)
     if not m:
         return name
-    kind = words["names"].get(m.group(1).lower(), m.group(1))
-    return words["plain_bare" if bare else "plain"].format(a=m.group(2), b=m.group(3), kind=kind)
+    key = m.group(1).lower()
+    kind = words["names"].get(key, m.group(1))
+    template = words["plain_bare" if bare else "plain"]
+    if isinstance(template, dict):                  # languages where "a" depends on the word: ein Stein, eine Platte
+        template = template[key]
+    return template.format(a=m.group(2), b=m.group(3), kind=kind)
+
+
+def item(colour, name, words):
+    """A brick in a colour, in the language's order: "red 2 by 4 brick", "2 mal 4 Stein in Rot"."""
+    return words["item"].format(colour=colour, name=name)
 
 
 def color_name(color_id, rebrickable_name, words):

@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Klossar",
+  "description": "Hitta LEGO-klossar med rösten: vad en del heter, vilka färger den finns i, vilka set den är med i och elementnumret du söker efter i Pick a Brick. Plus en klosslista och en beställningslapp att skriva ut.",
+  "examples": [
+    "jag behöver en röd två gånger fyra kloss",
+    "hitta en mörkgrå ett gånger två platta med clips",
+    "vad är del 3001",
+    "vad är element 300121",
+    "vilka färger finns del 3023 i",
+    "vilka set har del 3001",
+    "hur många delar finns det i set 10266",
+    "sätt den på min klosslista",
+    "skriv ut min klosslista"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

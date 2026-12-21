@@ -1,0 +1,7 @@
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (une|un|la|le) (brique|briques|plaque|plaques|tuile|tuiles|pente|pièce lego) {thing}
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (brique|briques|plaque|plaques|tuile|tuiles|pente|pièce lego) {thing}
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (une|un) (brique|plaque|tuile|pente) {thing} avec (un|une) {feature}
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (une|un) (brique|plaque|tuile|pente) {thing} avec {feature}
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (brique|plaque|tuile|pente) {thing} avec (un|une) {feature}
+(trouve|j'ai besoin d'|je cherche|il me manque|il me faut) (brique|plaque|tuile|pente) {thing} avec {feature}
+quelle pièce est (une|un) (brique|plaque|tuile) {thing}
