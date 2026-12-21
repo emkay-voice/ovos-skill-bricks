@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-bricks"
+version = "0.1.0a1"
+description = "Find LEGO bricks by voice - what a part is, its colours, the sets it's in and its element number for Pick a Brick. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "lego", "bricks", "rebrickable", "kids", "family"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Games/Entertainment",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "requests",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-bricks"
+Issues = "https://github.com/emkay-voice/ovos-skill-bricks/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Data = "https://github.com/emkay-voice/bricks-data"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-bricks.emkay-voice" = "ovos_skill_bricks:BricksSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_bricks"]
+
+[tool.setuptools.package-dir]
+ovos_skill_bricks = ""
+
+[tool.setuptools.package-data]
+ovos_skill_bricks = ["locale/**/*", "*.json", "*.png", "*.svg"]

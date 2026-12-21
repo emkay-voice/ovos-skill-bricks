@@ -1,0 +1,10 @@
+hvilke sæt (har|indeholder) (del|klods) (nummer|nr) {number}
+hvilke sæt (har|indeholder) (del|klods) {number}
+hvilke sæt er (del|klods) (nummer|nr) {number} med i
+hvilke sæt er (del|klods) (nummer|nr) {number} i
+hvilke sæt er (del|klods) {number} med i
+hvilke sæt er (del|klods) {number} i
+hvor (findes|er) (del|klods) (nummer|nr) {number} med
+hvor (findes|er) (del|klods) (nummer|nr) {number}
+hvor (findes|er) (del|klods) {number} med
+hvor (findes|er) (del|klods) {number}

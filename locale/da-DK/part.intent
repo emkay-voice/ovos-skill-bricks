@@ -1,0 +1,10 @@
+hvad er (del|klods|brik) (nummer|nr) {number}
+hvad er (del|klods|brik) {number}
+fortæl mig om (del|klods|brik) (nummer|nr) {number}
+fortæl om (del|klods|brik) (nummer|nr) {number}
+fortæl mig om (del|klods|brik) {number}
+fortæl om (del|klods|brik) {number}
+hvilken (del|klods) er (nummer|nr) {number}
+hvilken (del|klods) er {number}
+slå (del|klods) (nummer|nr) {number} op
+slå (del|klods) {number} op

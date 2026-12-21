@@ -9,12 +9,13 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
 ## Examples
 
+- "I need a red two by four brick"
+- "Find a dark grey one by two plate with a clip"
 - "What is part 3001?"
-- "I need a dark grey one by two plate with a clip"
-- "Which colours does the two by four brick come in?"
-- "Which sets have a red two by four brick?"
+- "What is element 300121?"
+- "Which colours does part 3023 come in?"
+- "Which sets have part 3001?"
 - "How many parts are in set 10266?"
-- "What can I build with my sets?" (with your own Rebrickable collection)
 
 ## How it works
 
@@ -28,22 +29,35 @@ part in that colour.
   [bricks-data](https://github.com/emkay-voice/bricks-data) rebuilds them every
   week as small files, and the skill fetches only the part or set you ask
   about, plus a small search index, and keeps them on the device.
-- **Your own collection** is optional: with your own Rebrickable API key the
-  skill can read your sets and parts and tell you what you can build.
 - **Pick a Brick** has no public way in, so the skill doesn't scrape it.
-  It shows the element number and a link (and a QR code) to LEGO's store,
-  where you see price and stock yourself.
+  It gives you the element number to type into LEGO's store, where you see
+  price and stock yourself.
+- **On the screen** you see the part in the colour you asked for, with its
+  element number.
+- **Describing a brick** works with the kind (brick, plate, tile, slope, round,
+  technic …), the size ("two by four", "1 x 2") and the colour, plus a few
+  features ("with a clip", "with a handle"). The words for each language are in
+  [`locale/<lang>/words.json`](https://github.com/emkay-voice/ovos-skill-bricks/blob/main/locale/en-US/words.json).
+
+## Coming
+
+- My brick list and an order slip to print ([#7](https://github.com/emkay-voice/ovos-skill-bricks/issues/7))
+- What can I build from these bricks? – from your list, your sets or your Rebrickable collection,
+  and then straight on to Build Buddy ([#5](https://github.com/emkay-voice/ovos-skill-bricks/issues/5))
 
 ## Settings
 
-- Rebrickable API key (optional, for your own collection)
-- Show the Pick a Brick link: on/off
+- Show the element number for Pick a Brick on the screen: on/off
+- Where the data comes from (bricks-data's address, if you host your own copy)
 
 ## Languages
 
-Part names in Rebrickable are English. The skill says the kind of part
-(brick, plate, tile, slope …), the size and the colour in the user's language,
-and shows the English name on screen.
+English and Danish so far; Emkay's other languages follow
+([#3](https://github.com/emkay-voice/ovos-skill-bricks/issues/3)).
+
+Part names in Rebrickable are English. Plain bricks, plates and tiles are said
+in the user's language ("en 2 gange 4 klods"), colours too; other parts keep
+their English name, and the screen always shows it.
 
 ## Category
 **Productivity**

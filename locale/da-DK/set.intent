@@ -1,0 +1,20 @@
+fortæl mig om lego sæt (nummer|nr) {number}
+fortæl mig om sæt (nummer|nr) {number}
+fortæl om lego sæt (nummer|nr) {number}
+fortæl om sæt (nummer|nr) {number}
+fortæl mig om lego sæt {number}
+fortæl mig om sæt {number}
+fortæl om lego sæt {number}
+fortæl om sæt {number}
+hvad er lego sæt (nummer|nr) {number}
+hvad er sæt (nummer|nr) {number}
+hvad er lego sæt {number}
+hvad er sæt {number}
+hvor mange (dele|klodser) er der i lego sæt (nummer|nr) {number}
+hvor mange (dele|klodser) er der i sæt (nummer|nr) {number}
+hvor mange (dele|klodser) er der i lego sæt {number}
+hvor mange (dele|klodser) er der i sæt {number}
+slå lego sæt (nummer|nr) {number} op
+slå sæt (nummer|nr) {number} op
+slå lego sæt {number} op
+slå sæt {number} op

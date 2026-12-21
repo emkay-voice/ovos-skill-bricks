@@ -1,0 +1,16 @@
+(tell me about|what is) lego set number {number}
+(tell me about|what is) set number {number}
+(tell me about|what is) lego set {number}
+(tell me about|what is) set {number}
+how many (parts|pieces|bricks) are there in lego set number {number}
+how many (parts|pieces|bricks) are there in set number {number}
+how many (parts|pieces|bricks) are in lego set number {number}
+how many (parts|pieces|bricks) are in set number {number}
+how many (parts|pieces|bricks) are there in lego set {number}
+how many (parts|pieces|bricks) are there in set {number}
+how many (parts|pieces|bricks) are in lego set {number}
+how many (parts|pieces|bricks) are in set {number}
+look up lego set number {number}
+look up set number {number}
+look up lego set {number}
+look up set {number}

@@ -1,0 +1,14 @@
+{"utterance": "jeg mangler en rød to gange fire klods", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "find en mørkegrå en gange to plade", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "find en mørkegrå en gange to plade med klips", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "jeg leder efter en hvid rund flise", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "hvad er del 3001", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent"}
+{"utterance": "fortæl mig om klods 3023", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent"}
+{"utterance": "hvad er element 300121", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent"}
+{"utterance": "slå element 4211111 op", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent"}
+{"utterance": "hvilke farver findes del 3023 i", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent"}
+{"utterance": "hvilke farver er der af klods 3001", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent"}
+{"utterance": "hvilke sæt har del 3001", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
+{"utterance": "hvilke sæt indeholder klods 3023", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
+{"utterance": "hvor mange dele er der i sæt 10266", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
+{"utterance": "fortæl mig om lego sæt 10266", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}

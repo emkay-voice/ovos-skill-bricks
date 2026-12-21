@@ -1,0 +1,10 @@
+hvad er element (nummer|nr) {number}
+hvad er element {number}
+slå element (nummer|nr) {number} op
+slå element {number} op
+hvilken (del|klods) er element (nummer|nr) {number}
+hvilken (del|klods) er element {number}
+fortæl mig om element (nummer|nr) {number}
+fortæl om element (nummer|nr) {number}
+fortæl mig om element {number}
+fortæl om element {number}

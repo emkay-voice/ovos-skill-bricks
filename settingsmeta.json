@@ -1,0 +1,23 @@
+{
+  "skillMetadata": {
+    "sections": [
+      {
+        "name": "Bricks",
+        "fields": [
+          {
+            "name": "pick_a_brick",
+            "type": "checkbox",
+            "label": "Show the element number for Pick a Brick on the screen",
+            "value": "true"
+          },
+          {
+            "name": "data_url",
+            "type": "text",
+            "label": "Where the LEGO data comes from (bricks-data)",
+            "value": "https://emkay.ai/bricks-data/"
+          }
+        ]
+      }
+    ]
+  }
+}

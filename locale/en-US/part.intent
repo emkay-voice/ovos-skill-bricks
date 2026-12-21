@@ -1,0 +1,8 @@
+what is (part|piece|brick) number {number}
+what is (part|piece|brick) {number}
+tell me about (part|piece|brick) number {number}
+tell me about (part|piece|brick) {number}
+which (part|piece|brick) is number {number}
+which (part|piece|brick) is {number}
+look up (part|piece|brick) number {number}
+look up (part|piece|brick) {number}

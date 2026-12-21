@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Bricks",
+  "description": "Find LEGO bricks by voice: what a part is called, which colours it comes in, which sets have it, and the element number to look for in Pick a Brick.",
+  "examples": [
+    "I need a red two by four brick",
+    "find a dark grey one by two plate with a clip",
+    "what is part 3001",
+    "what is element 300121",
+    "which colours does part 3023 come in",
+    "which sets have part 3001",
+    "how many parts are in set 10266"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

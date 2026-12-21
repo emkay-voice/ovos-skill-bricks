@@ -1,0 +1,16 @@
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (en|et|den|det|nogle) {thing} (klods|klodser|plade|plader|flise|fliser|skråklods|legoklods|legodel)
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) {thing} (klods|klodser|plade|plader|flise|fliser|skråklods|legoklods|legodel)
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (en|et|den) lego (klods|plade|flise|skråklods) {thing}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (en|et|den) (klods|plade|flise|skråklods) {thing}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) lego (klods|plade|flise|skråklods) {thing}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (klods|plade|flise|skråklods) {thing}
+hvilken lego (del|klods) er (en|et|den) {thing} (klods|plade|flise|skråklods)
+hvilken (del|klods) er (en|et|den) {thing} (klods|plade|flise|skråklods)
+(find|slå) (en|et) legoklods {thing} op
+(find|slå) (en|et) legoklods {thing}
+(find|slå) legoklods {thing} op
+(find|slå) legoklods {thing}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (en|et|den) {thing} (klods|plade|flise|skråklods) med (en|et) {feature}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) (en|et|den) {thing} (klods|plade|flise|skråklods) med {feature}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) {thing} (klods|plade|flise|skråklods) med (en|et) {feature}
+(find|jeg mangler|jeg skal bruge|jeg leder efter|jeg søger) {thing} (klods|plade|flise|skråklods) med {feature}

@@ -1,0 +1,43 @@
+"""How a brick is described, in English and Danish."""
+import pytest
+
+from ovos_skill_bricks import words
+
+
+@pytest.mark.parametrize("lang, text, wanted", [
+    ("en-US", "I need a red two by four brick", {"size": [2, 4], "colors": [4], "categories": [11, 5]}),
+    ("en-US", "a dark grey 1x2 plate with a clip", {"size": [1, 2], "colors": [72, 8], "categories": [14, 9], "words": ["clip"]}),
+    ("en-US", "a white one by one round tile", {"size": [1, 1], "colors": [15], "categories": [67]}),
+    ("da-DK", "jeg mangler en rød to-fire klods", {"size": [2, 4], "colors": [4], "categories": [11, 5]}),
+    ("da-DK", "find en mørkegrå 1 gange 2 plade med klips", {"size": [1, 2], "colors": [72, 8], "categories": [14, 9], "words": ["clip"]}),
+    ("da-DK", "en gul skråklods to på to", {"size": [2, 2], "colors": [14], "categories": [3]}),
+])
+def test_describe(lang, text, wanted):
+    got = words.describe(text, words.load(lang))
+    got.pop("height", None)
+    assert got == wanted
+
+
+def test_dark_red_is_not_red():
+    assert words.describe("a dark red brick", words.load("en-US"))["colors"] == [320]
+
+
+def test_height_is_kept():
+    assert words.describe("a 1 x 2 x 5 brick", words.load("en-US"))["height"] == 5
+
+
+def test_plain_names_in_the_users_words():
+    assert words.part_name("Brick 2 x 4", words.load("en-US")) == "a 2 by 4 brick"
+    assert words.part_name("Brick 2 x 4", words.load("da-DK")) == "en 2 gange 4 klods"
+    assert words.part_name("Plate Special 1 x 2 with Clip", words.load("da-DK")) == "Plate Special 1 x 2 with Clip"
+
+
+def test_colour_names_and_digits():
+    assert words.color_name(4, "Red", words.load("da-DK")) == "rød"
+    assert words.color_name(9999, "Any", words.load("da-DK")) == "Any"
+    assert words.digits("300121") == "3 0 0 1 2 1"
+    assert words.listing(["a", "b", "c"], words.load("da-DK")) == "a, b og c"
+
+
+def test_unknown_language_falls_back_to_english():
+    assert words.load("xx-XX")["and"] == "and"

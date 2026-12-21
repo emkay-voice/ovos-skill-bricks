@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pip_spec": "ovos-skill-bricks",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Klodser",
+  "description": "Find LEGO-klodser med stemmen: hvad en del hedder, hvilke farver den findes i, hvilke sæt den er med i, og elementnummeret du skal søge efter i Pick a Brick.",
+  "examples": [
+    "jeg mangler en rød to gange fire klods",
+    "find en mørkegrå en gange to plade med klips",
+    "hvad er del 3001",
+    "hvad er element 300121",
+    "hvilke farver findes del 3023 i",
+    "hvilke sæt har del 3001",
+    "hvor mange dele er der i sæt 10266"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png"
+}

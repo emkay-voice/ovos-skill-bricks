@@ -1,0 +1,13 @@
+{"utterance": "i need a red two by four brick", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "find a dark grey one by two plate with a clip", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "i'm looking for a white round tile", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "find.intent"}
+{"utterance": "what is part 3001", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent"}
+{"utterance": "tell me about brick 3023", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "part.intent"}
+{"utterance": "what is element 300121", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent"}
+{"utterance": "look up element 4211111", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "element.intent"}
+{"utterance": "which colours does part 3023 come in", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent"}
+{"utterance": "what colors does brick 3001 come in", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "colours.intent"}
+{"utterance": "which sets have part 3001", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
+{"utterance": "which sets is brick 3023 in", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
+{"utterance": "how many parts are in set 10266", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
+{"utterance": "tell me about lego set 10266", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}

@@ -1,0 +1,14 @@
+(find|i need|i am looking for|i'm looking for|i want|i'm missing|i am missing) (a|an|the|some) {thing} (brick|bricks|plate|plates|tile|tiles|slope|slopes|lego piece|lego part)
+(find|i need|i am looking for|i'm looking for|i want|i'm missing|i am missing) {thing} (brick|bricks|plate|plates|tile|tiles|slope|slopes|lego piece|lego part)
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) (a|an|the) lego (brick|plate|tile|slope) {thing}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) (a|an|the) (brick|plate|tile|slope) {thing}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) lego (brick|plate|tile|slope) {thing}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) (brick|plate|tile|slope) {thing}
+which lego (part|piece|brick) is (a|an|the) {thing} (brick|plate|tile|slope)
+which (part|piece|brick) is (a|an|the) {thing} (brick|plate|tile|slope)
+(find|look up) (a|an) lego {thing}
+(find|look up) lego {thing}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) (a|an|the) {thing} (brick|plate|tile|slope) with (a|an|the) {feature}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) (a|an|the) {thing} (brick|plate|tile|slope) with {feature}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) {thing} (brick|plate|tile|slope) with (a|an|the) {feature}
+(find|i need|i am looking for|i'm looking for|i'm missing|i am missing) {thing} (brick|plate|tile|slope) with {feature}

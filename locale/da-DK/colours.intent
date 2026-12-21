@@ -1,0 +1,8 @@
+hvilke farver (findes|fås|kommer) (del|klods) (nummer|nr) {number} i
+hvilke farver (findes|fås|kommer) (del|klods) {number} i
+i hvilke farver (findes|fås) (del|klods) (nummer|nr) {number}
+hvilke farver (findes|fås) (del|klods) (nummer|nr) {number}
+i hvilke farver (findes|fås) (del|klods) {number}
+hvilke farver (findes|fås) (del|klods) {number}
+hvilke farver er der af (del|klods) (nummer|nr) {number}
+hvilke farver er der af (del|klods) {number}
