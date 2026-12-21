@@ -1,4 +1,4 @@
-# Brick Finder
+# Bricks
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 > It may change a lot, or be dropped. Not in the Emkay store yet.
@@ -25,9 +25,9 @@ part in that colour.
 
 - **The catalogue** comes from [Rebrickable](https://rebrickable.com/downloads/)'s
   free downloads: every official set, part, colour and set inventory.
-  A GitHub Action in this repo turns them into a compact data file each week,
-  and the skill fetches that file once and keeps it on the device. So it works
-  offline, and nobody's server is asked every time you talk about a brick.
+  [bricks-data](https://github.com/emkay-voice/bricks-data) rebuilds them every
+  week as small files, and the skill fetches only the part or set you ask
+  about, plus a small search index, and keeps them on the device.
 - **Your own collection** is optional: with your own Rebrickable API key the
   skill can read your sets and parts and tell you what you can build.
 - **Pick a Brick** has no public way in, so the skill doesn't scrape it.
@@ -53,7 +53,7 @@ and shows the English name on screen.
 
 ## Questions and ideas
 
-Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-brick-finder/issues).
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-skill-bricks/issues).
 
 ## License
 
