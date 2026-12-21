@@ -68,10 +68,23 @@ def skill(tmp_path, web):
     BricksSkill.__del__ = lambda self: None
     BricksSkill.lang = property(lambda self: getattr(self, "_test_lang", "en-US"),
                                 lambda self, value: setattr(self, "_test_lang", value))
-    s = BricksSkill(bus=FakeBus(), skill_id=f"ovos-skill-bricks.test{next(_ids)}")
+    bus = FakeBus()
+    bus.sent = []
+    original_emit = bus.emit
+
+    def emit(message):
+        bus.sent.append(message)
+        return original_emit(message)
+    bus.emit = emit
+    s = BricksSkill(bus=bus, skill_id=f"ovos-skill-bricks.test{next(_ids)}")
     s.catalogue = Catalogue(tmp_path, "https://emkay.ai/bricks-data/", get=web)
-    s.said, s.shown = [], []
+    from ovos_skill_bricks.bricklist import BrickList
+    s.bricks = BrickList(tmp_path / "list")
+    s.said, s.shown, s.replies, s.pages = [], [], [], []
     s.speak_dialog = lambda name, data=None, *a, **k: s.said.append((name, data or {}))
+    s.get_response = lambda dialog="", *a, **k: (s.said.append((dialog, {})), s.replies.pop(0) if s.replies else None)[1]
+    s.ask_yesno = lambda dialog, data=None, *a, **k: (s.said.append((dialog, data or {})), s.replies.pop(0) if s.replies else None)[1]
+    s.gui.show_page = lambda name, *a, **k: s.pages.append((name, dict(s.gui.items()) if hasattr(s.gui, "items") else {}))
 
     def show(image, title, caption=""):
         if image:

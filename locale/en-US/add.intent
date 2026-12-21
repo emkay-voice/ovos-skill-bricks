@@ -1,0 +1,6 @@
+put (it|that|this) on my (brick list|lego list)
+add (it|that|this) to my (brick list|lego list)
+write (it|that) on my (brick list|lego list)
+i need {count} of (those|them|these)
+put {count} (of those|of them) on my (brick list|lego list)
+add {count} (of those|of them) to my (brick list|lego list)

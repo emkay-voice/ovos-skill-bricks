@@ -12,3 +12,11 @@
 {"utterance": "hvilke sæt indeholder klods 3023", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
 {"utterance": "hvor mange dele er der i sæt 10266", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
 {"utterance": "fortæl mig om lego sæt 10266", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
+{"utterance": "sæt den på min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent"}
+{"utterance": "jeg skal bruge fire af dem", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent"}
+{"utterance": "tag den af min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent"}
+{"utterance": "hvad står der på min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent"}
+{"utterance": "vis klodslisten", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent"}
+{"utterance": "tøm min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent"}
+{"utterance": "udskriv min klodsliste", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
+{"utterance": "lav en bestillingsseddel", "lang": "da-DK", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}

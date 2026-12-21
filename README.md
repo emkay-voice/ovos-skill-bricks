@@ -16,6 +16,9 @@ Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 - "Which colours does part 3023 come in?"
 - "Which sets have part 3001?"
 - "How many parts are in set 10266?"
+- "Put it on my brick list" · "I need four of those"
+- "What's on my brick list?" · "Take it off my brick list" · "Clear my brick list"
+- "Print my brick list" / "Make an order slip"
 
 ## How it works
 
@@ -33,7 +36,19 @@ part in that colour.
   It gives you the element number to type into LEGO's store, where you see
   price and stock yourself.
 - **On the screen** you see the part in the colour you asked for, with its
-  element number.
+  element number. When a few bricks fit what you said, they're shown with
+  pictures and numbers, and Bricks asks which one – say "number two", "the one
+  with the clip", or tap it.
+- **My brick list** keeps the bricks you need: "put it on my brick list", or
+  "I need four of those". It is kept on the device, and shown with pictures.
+- **The order slip** is the list on paper – each brick's picture, colour, how
+  many, and the element number in big digits, with a box to tick. Have it in
+  hand at the PC when ordering in Pick a Brick, or give it to a grown-up.
+  Bricks sends it as `ovos.document.print`; Emkay shows a *Tap to print*
+  button (the print dialog can also save it as PDF). It is also saved as
+  `order-slip.html` in the skill's folder.
+
+  <img src="https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/docs/order-slip.png" alt="An order slip in Danish: four bricks with pictures, colours, element numbers, how many and a box to tick" width="560">
 - **Describing a brick** works with the kind (brick, plate, tile, slope, round,
   technic …), the size ("two by four", "1 x 2") and the colour, plus a few
   features ("with a clip", "with a handle"). The words for each language are in
@@ -41,7 +56,6 @@ part in that colour.
 
 ## Coming
 
-- My brick list and an order slip to print ([#7](https://github.com/emkay-voice/ovos-skill-bricks/issues/7))
 - What can I build from these bricks? – from your list, your sets or your Rebrickable collection,
   and then straight on to Build Buddy ([#5](https://github.com/emkay-voice/ovos-skill-bricks/issues/5))
 

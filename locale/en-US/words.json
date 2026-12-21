@@ -1,77 +1,607 @@
 {
-  "numbers": {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
-              "nine": 9, "ten": 10, "twelve": 12, "sixteen": 16},
-  "by": ["by", "x", "times", "-"],
+  "numbers": {
+    "one": 1,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+    "six": 6,
+    "seven": 7,
+    "eight": 8,
+    "nine": 9,
+    "ten": 10,
+    "twelve": 12,
+    "sixteen": 16
+  },
+  "by": [
+    "by",
+    "x",
+    "times",
+    "-"
+  ],
   "and": "and",
-  "names": {"brick": "brick", "plate": "plate", "tile": "tile"},
+  "names": {
+    "brick": "brick",
+    "plate": "plate",
+    "tile": "tile"
+  },
   "plain": "a {a} by {b} {kind}",
   "kinds": [
-    {"words": ["round brick", "round bricks", "cone"], "categories": [20]},
-    {"words": ["round plate", "round plates", "dish"], "categories": [21]},
-    {"words": ["round tile", "round tiles"], "categories": [67]},
-    {"words": ["curved slope", "curved brick", "curve"], "categories": [37]},
-    {"words": ["slope", "slopes", "sloped brick", "roof brick", "roof tile"], "categories": [3]},
-    {"words": ["wedge", "wedge plate"], "categories": [6, 49]},
-    {"words": ["technic brick", "technic bricks"], "categories": [8]},
-    {"words": ["baseplate", "base plate"], "categories": [1]},
-    {"words": ["brick", "bricks", "block"], "categories": [11, 5]},
-    {"words": ["plate", "plates"], "categories": [14, 9]},
-    {"words": ["tile", "tiles", "flat tile"], "categories": [19, 15]},
-    {"words": ["beam", "liftarm"], "categories": [51, 55]},
-    {"words": ["axle"], "categories": [46]},
-    {"words": ["pin", "technic pin"], "categories": [53]},
-    {"words": ["gear", "cog"], "categories": [52]},
-    {"words": ["wheel", "tyre", "tire"], "categories": [29]},
-    {"words": ["window", "door"], "categories": [16]},
-    {"words": ["panel"], "categories": [23]}
+    {
+      "words": [
+        "round brick",
+        "round bricks",
+        "cone"
+      ],
+      "categories": [
+        20
+      ]
+    },
+    {
+      "words": [
+        "round plate",
+        "round plates",
+        "dish"
+      ],
+      "categories": [
+        21
+      ]
+    },
+    {
+      "words": [
+        "round tile",
+        "round tiles"
+      ],
+      "categories": [
+        67
+      ]
+    },
+    {
+      "words": [
+        "curved slope",
+        "curved brick",
+        "curve"
+      ],
+      "categories": [
+        37
+      ]
+    },
+    {
+      "words": [
+        "slope",
+        "slopes",
+        "sloped brick",
+        "roof brick",
+        "roof tile"
+      ],
+      "categories": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "wedge",
+        "wedge plate"
+      ],
+      "categories": [
+        6,
+        49
+      ]
+    },
+    {
+      "words": [
+        "technic brick",
+        "technic bricks"
+      ],
+      "categories": [
+        8
+      ]
+    },
+    {
+      "words": [
+        "baseplate",
+        "base plate"
+      ],
+      "categories": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "brick",
+        "bricks",
+        "block"
+      ],
+      "categories": [
+        11,
+        5
+      ]
+    },
+    {
+      "words": [
+        "plate",
+        "plates"
+      ],
+      "categories": [
+        14,
+        9
+      ]
+    },
+    {
+      "words": [
+        "tile",
+        "tiles",
+        "flat tile"
+      ],
+      "categories": [
+        19,
+        15
+      ]
+    },
+    {
+      "words": [
+        "beam",
+        "liftarm"
+      ],
+      "categories": [
+        51,
+        55
+      ]
+    },
+    {
+      "words": [
+        "axle"
+      ],
+      "categories": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "pin",
+        "technic pin"
+      ],
+      "categories": [
+        53
+      ]
+    },
+    {
+      "words": [
+        "gear",
+        "cog"
+      ],
+      "categories": [
+        52
+      ]
+    },
+    {
+      "words": [
+        "wheel",
+        "tyre",
+        "tire"
+      ],
+      "categories": [
+        29
+      ]
+    },
+    {
+      "words": [
+        "window",
+        "door"
+      ],
+      "categories": [
+        16
+      ]
+    },
+    {
+      "words": [
+        "panel"
+      ],
+      "categories": [
+        23
+      ]
+    }
   ],
   "features": [
-    {"words": ["clip", "clips"], "name": "clip"},
-    {"words": ["hinge"], "name": "hinge"},
-    {"words": ["axle hole", "axle holes", "cross hole"], "name": "axle hole"},
-    {"words": ["hole", "holes"], "name": "hole"},
-    {"words": ["studs on the side", "stud on the side", "side stud", "side studs"], "name": "on side"},
-    {"words": ["groove"], "name": "groove"},
-    {"words": ["handle", "bar"], "name": "bar"},
-    {"words": ["corner"], "name": "corner"},
-    {"words": ["jumper", "middle stud", "one stud in the middle"], "name": "jumper"},
-    {"words": ["cheese"], "name": "cheese"},
-    {"words": ["inverted", "upside down"], "name": "inverted"},
-    {"words": ["open stud", "hollow stud"], "name": "open stud"}
+    {
+      "words": [
+        "clip",
+        "clips"
+      ],
+      "name": "clip"
+    },
+    {
+      "words": [
+        "hinge"
+      ],
+      "name": "hinge"
+    },
+    {
+      "words": [
+        "axle hole",
+        "axle holes",
+        "cross hole"
+      ],
+      "name": "axle hole"
+    },
+    {
+      "words": [
+        "hole",
+        "holes"
+      ],
+      "name": "hole"
+    },
+    {
+      "words": [
+        "studs on the side",
+        "stud on the side",
+        "side stud",
+        "side studs"
+      ],
+      "name": "on side"
+    },
+    {
+      "words": [
+        "groove"
+      ],
+      "name": "groove"
+    },
+    {
+      "words": [
+        "handle",
+        "bar"
+      ],
+      "name": "bar"
+    },
+    {
+      "words": [
+        "corner"
+      ],
+      "name": "corner"
+    },
+    {
+      "words": [
+        "jumper",
+        "middle stud",
+        "one stud in the middle"
+      ],
+      "name": "jumper"
+    },
+    {
+      "words": [
+        "cheese"
+      ],
+      "name": "cheese"
+    },
+    {
+      "words": [
+        "inverted",
+        "upside down"
+      ],
+      "name": "inverted"
+    },
+    {
+      "words": [
+        "open stud",
+        "hollow stud"
+      ],
+      "name": "open stud"
+    }
   ],
   "colors": [
-    {"words": ["black"], "ids": [0]},
-    {"words": ["white"], "ids": [15]},
-    {"words": ["light grey", "light gray", "light bluish grey", "light bluish gray"], "ids": [71, 7]},
-    {"words": ["dark grey", "dark gray", "dark bluish grey", "dark bluish gray"], "ids": [72, 8]},
-    {"words": ["grey", "gray"], "ids": [71, 72, 7, 8]},
-    {"words": ["dark red"], "ids": [320]},
-    {"words": ["red"], "ids": [4]},
-    {"words": ["yellow"], "ids": [14]},
-    {"words": ["dark blue"], "ids": [272]},
-    {"words": ["light blue", "azure"], "ids": [322, 9]},
-    {"words": ["blue"], "ids": [1]},
-    {"words": ["dark green"], "ids": [288]},
-    {"words": ["sand green"], "ids": [378]},
-    {"words": ["lime", "lime green"], "ids": [27]},
-    {"words": ["light green", "bright green"], "ids": [10]},
-    {"words": ["green"], "ids": [2]},
-    {"words": ["dark orange"], "ids": [484]},
-    {"words": ["orange"], "ids": [25]},
-    {"words": ["dark brown"], "ids": [308]},
-    {"words": ["brown", "reddish brown"], "ids": [70, 6]},
-    {"words": ["dark tan"], "ids": [28]},
-    {"words": ["tan", "beige", "sand"], "ids": [19]},
-    {"words": ["gold"], "ids": [297]},
-    {"words": ["silver"], "ids": [179]},
-    {"words": ["pink"], "ids": [29, 5]},
-    {"words": ["magenta"], "ids": [26]},
-    {"words": ["purple", "dark purple"], "ids": [85]},
-    {"words": ["turquoise"], "ids": [3]},
-    {"words": ["transparent red", "clear red"], "ids": [36]},
-    {"words": ["transparent blue", "clear blue"], "ids": [41]},
-    {"words": ["transparent yellow", "clear yellow"], "ids": [46]},
-    {"words": ["transparent orange", "clear orange"], "ids": [182]},
-    {"words": ["transparent", "clear", "see-through"], "ids": [47]}
-  ]
+    {
+      "words": [
+        "black"
+      ],
+      "ids": [
+        0
+      ]
+    },
+    {
+      "words": [
+        "white"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "words": [
+        "light grey",
+        "light gray",
+        "light bluish grey",
+        "light bluish gray"
+      ],
+      "ids": [
+        71,
+        7
+      ]
+    },
+    {
+      "words": [
+        "dark grey",
+        "dark gray",
+        "dark bluish grey",
+        "dark bluish gray"
+      ],
+      "ids": [
+        72,
+        8
+      ]
+    },
+    {
+      "words": [
+        "grey",
+        "gray"
+      ],
+      "ids": [
+        71,
+        72,
+        7,
+        8
+      ]
+    },
+    {
+      "words": [
+        "dark red"
+      ],
+      "ids": [
+        320
+      ]
+    },
+    {
+      "words": [
+        "red"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "words": [
+        "yellow"
+      ],
+      "ids": [
+        14
+      ]
+    },
+    {
+      "words": [
+        "dark blue"
+      ],
+      "ids": [
+        272
+      ]
+    },
+    {
+      "words": [
+        "light blue",
+        "azure"
+      ],
+      "ids": [
+        322,
+        9
+      ]
+    },
+    {
+      "words": [
+        "blue"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "words": [
+        "dark green"
+      ],
+      "ids": [
+        288
+      ]
+    },
+    {
+      "words": [
+        "sand green"
+      ],
+      "ids": [
+        378
+      ]
+    },
+    {
+      "words": [
+        "lime",
+        "lime green"
+      ],
+      "ids": [
+        27
+      ]
+    },
+    {
+      "words": [
+        "light green",
+        "bright green"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "words": [
+        "green"
+      ],
+      "ids": [
+        2
+      ]
+    },
+    {
+      "words": [
+        "dark orange"
+      ],
+      "ids": [
+        484
+      ]
+    },
+    {
+      "words": [
+        "orange"
+      ],
+      "ids": [
+        25
+      ]
+    },
+    {
+      "words": [
+        "dark brown"
+      ],
+      "ids": [
+        308
+      ]
+    },
+    {
+      "words": [
+        "brown",
+        "reddish brown"
+      ],
+      "ids": [
+        70,
+        6
+      ]
+    },
+    {
+      "words": [
+        "dark tan"
+      ],
+      "ids": [
+        28
+      ]
+    },
+    {
+      "words": [
+        "tan",
+        "beige",
+        "sand"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "words": [
+        "gold"
+      ],
+      "ids": [
+        297
+      ]
+    },
+    {
+      "words": [
+        "silver"
+      ],
+      "ids": [
+        179
+      ]
+    },
+    {
+      "words": [
+        "pink"
+      ],
+      "ids": [
+        29,
+        5
+      ]
+    },
+    {
+      "words": [
+        "magenta"
+      ],
+      "ids": [
+        26
+      ]
+    },
+    {
+      "words": [
+        "purple",
+        "dark purple"
+      ],
+      "ids": [
+        85
+      ]
+    },
+    {
+      "words": [
+        "turquoise"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "words": [
+        "transparent red",
+        "clear red"
+      ],
+      "ids": [
+        36
+      ]
+    },
+    {
+      "words": [
+        "transparent blue",
+        "clear blue"
+      ],
+      "ids": [
+        41
+      ]
+    },
+    {
+      "words": [
+        "transparent yellow",
+        "clear yellow"
+      ],
+      "ids": [
+        46
+      ]
+    },
+    {
+      "words": [
+        "transparent orange",
+        "clear orange"
+      ],
+      "ids": [
+        182
+      ]
+    },
+    {
+      "words": [
+        "transparent",
+        "clear",
+        "see-through"
+      ],
+      "ids": [
+        47
+      ]
+    }
+  ],
+  "ordinals": {
+    "first": 1,
+    "second": 2,
+    "third": 3,
+    "fourth": 4,
+    "last": -1,
+    "number one": 1,
+    "number two": 2,
+    "number three": 3,
+    "number four": 4
+  },
+  "slip": {
+    "lang": "en",
+    "title": "My bricks",
+    "intro": "{count} bricks to get – {date}. Type the element number into Pick a Brick's search.",
+    "brick": "Brick",
+    "element": "Element number",
+    "count": "How many",
+    "got": "Got it",
+    "footer": "Made by Bricks for Emkay. Brick data from Rebrickable. LEGO® is a trademark of the LEGO Group."
+  },
+  "plain_bare": "{a} by {b} {kind}"
 }

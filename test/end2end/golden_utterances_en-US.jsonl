@@ -11,3 +11,11 @@
 {"utterance": "which sets is brick 3023 in", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "sets_with.intent"}
 {"utterance": "how many parts are in set 10266", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
 {"utterance": "tell me about lego set 10266", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "set.intent"}
+{"utterance": "put it on my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent"}
+{"utterance": "i need four of those", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "add.intent"}
+{"utterance": "take it off my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "remove.intent"}
+{"utterance": "what's on my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent"}
+{"utterance": "show my lego list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "read_list.intent"}
+{"utterance": "clear my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "clear_list.intent"}
+{"utterance": "print my brick list", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}
+{"utterance": "make an order slip", "lang": "en-US", "skill_id": "ovos-skill-bricks.emkay-voice", "intent_label": "print.intent"}

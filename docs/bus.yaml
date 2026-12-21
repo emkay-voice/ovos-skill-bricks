@@ -1,0 +1,14 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.document.print:
+    when: '"print my brick list" – the order slip as a page to print (in Emkay a "Tap to print" button)'
+    data: '{id, title, html}'
+listens:
+  ovos.document.print.response:
+    does: 'the device shows a "Tap to print" button: Bricks says so'
+  gui.interaction:
+    does: 'a tap on one of the bricks to choose from (SYSTEM_select)'
+  ovos-skill-bricks.emkay-voice.select:
+    does: 'a tap on one of the bricks to choose from (SYSTEM_select, legacy GUI)'

@@ -124,7 +124,7 @@ class Catalogue:
                 continue
             hits.append((uses, num, name, colors))
         hits.sort(key=lambda h: (-h[0], h[1]))
-        return [{"num": n, "name": nm, "colors": cs} for _, n, nm, cs in hits[:limit]]
+        return [{"num": n, "name": nm, "colors": cs, "uses": u} for u, n, nm, cs in hits[:limit]]
 
 
 def best_color(part, wanted=None):

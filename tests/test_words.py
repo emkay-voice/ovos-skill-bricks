@@ -41,3 +41,22 @@ def test_colour_names_and_digits():
 
 def test_unknown_language_falls_back_to_english():
     assert words.load("xx-XX")["and"] == "and"
+
+
+def test_choices():
+    labels = ["Plate 1 x 2", "Plate Special 1 x 2 with Clip", "Plate Special 1 x 2 with Bar Handle"]
+    en, da = words.load("en-US"), words.load("da-DK")
+    assert words.choice("the second one", labels, en) == 1
+    assert words.choice("number three", labels, en) == 2
+    assert words.choice("the one with the clip", labels, en) == 1
+    assert words.choice("two", labels, en) == 1
+    assert words.choice("den sidste", labels, da) == 2
+    assert words.choice("den med håndtag", labels, da) == 2
+    assert words.choice("ved ikke", labels, da) is None
+    assert words.choice("number nine", labels, en) is None
+
+
+def test_count():
+    assert words.count("i need four of those", words.load("en-US")) == 4
+    assert words.count("put it on my brick list", words.load("en-US")) == 1
+    assert words.count("jeg skal bruge 6 af dem", words.load("da-DK")) == 6

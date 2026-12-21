@@ -71,13 +71,13 @@ def describe(text, words):
     return wanted
 
 
-def part_name(name, words):
+def part_name(name, words, bare=False):
     """A plain brick, plate or tile in the user's words ("en 2 gange 4 klods"), else Rebrickable's English name."""
     m = NAME.match(name)
     if not m:
         return name
     kind = words["names"].get(m.group(1).lower(), m.group(1))
-    return words["plain"].format(a=m.group(2), b=m.group(3), kind=kind)
+    return words["plain_bare" if bare else "plain"].format(a=m.group(2), b=m.group(3), kind=kind)
 
 
 def color_name(color_id, rebrickable_name, words):
@@ -97,3 +97,33 @@ def listing(items, words):
     if len(items) < 2:
         return "".join(items)
     return ", ".join(items[:-1]) + f" {words['and']} " + items[-1]
+
+
+def count(text, words, default=1):
+    """How many: "four of those", "fire af dem", "4" -> 4."""
+    text = " " + (text or "").lower() + " "
+    m = re.search(r"\d+", text)
+    if m:
+        return int(m.group(0))
+    for word, value in sorted(words["numbers"].items(), key=lambda kv: -len(kv[0])):
+        if re.search(r"(?<!\w)" + re.escape(word) + r"(?!\w)", text):
+            return value
+    return default
+
+
+def choice(answer, labels, words):
+    """Which of the choices on the screen was meant: "two", "the second", "nummer to",
+    or words from its name ("the one with the clip"). Returns its index, or None."""
+    text = " " + (answer or "").lower() + " "
+    for phrase, n in sorted(words["ordinals"].items(), key=lambda kv: -len(kv[0])):
+        if re.search(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", text):
+            return len(labels) - 1 if n == -1 else (n - 1 if n <= len(labels) else None)
+    features = {e["name"] for p, e in _phrases(words["features"]) if _take(text, p)[0]}
+    if features:                                     # "the one with the clip": not the number one
+        hits = [i for i, label in enumerate(labels) if any(f in label.lower() for f in features)]
+        if len(hits) == 1:
+            return hits[0]
+    n = count(answer, words, default=None)
+    if n is not None and 1 <= n <= len(labels):
+        return n - 1
+    return None

@@ -12,33 +12,43 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Bricks – find LEGO bricks by voice.
+"""Bricks – find LEGO bricks by voice, and keep a list of the ones you need.
 
 Hold a brick, or miss one, and ask: "I need a red two by four brick", "what
 is part 3001?", "what is element 300121?", "which colours does part 3023 come
 in?", "which sets have part 3001?", "how many parts are in set 10266?".
-Bricks says what it is and shows it on the screen with its element number –
-the number to look for in LEGO's Pick a Brick.
+Bricks says what it is and shows it with its element number – the number to
+look for in LEGO's Pick a Brick. When a few bricks fit, it shows them with
+pictures and asks which one ("number two", "the one with the clip").
+
+"Put it on my list" (or "I need four of those") keeps the brick on my brick
+list; "print my list" makes the order slip – a page with pictures, colours,
+element numbers and how many – to have in hand when ordering, or to give to
+a grown-up (ovos.document.print; in Emkay a "Tap to print" button).
 
 The catalogue is Rebrickable's, rebuilt every week by bricks-data as small
 files; Bricks fetches only what it's asked about and keeps it on the device
 (catalogue.py). How people describe bricks, per language, is in
 locale/<lang>/words.json (words.py).
 
-No threads of its own and nothing that waits for the bus: Emkay runs in a
-browser (Pyodide), where neither works. Made for Emkay, works on any
-OpenVoiceOS. See README.md.
+No threads of its own: Emkay runs in a browser (Pyodide). Made for Emkay,
+works on any OpenVoiceOS. See README.md.
 """
 import re
 
+from ovos_bus_client.message import Message
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
-from . import words
+from . import slip, words
+from .bricklist import BrickList
 from .catalogue import DATA_URL, Catalogue, best_color, set_num
 
+#: a brick is offered as a choice only if it is in at least this share of the sets the best one is in
+CHOICE_SHARE = 0.25
+CHOICES = 4
 
 
 def newest_element(elements):
@@ -73,6 +83,12 @@ class BricksSkill(OVOSSkill):
 
     def initialize(self):
         self.catalogue = Catalogue(self.file_system.path, self.settings.get("data_url") or DATA_URL)
+        self.bricks = BrickList(self.file_system.path)
+        self.last = None          # the brick last found or shown: what "put it on my list" means
+        self.offered = []         # the bricks on the screen to choose from, while a choice is open
+        self.add_event(f"{self.skill_id}.select", self.handle_tapped)      # a tap on a choice (GUI-1 legacy)
+        self.add_event("gui.interaction", self.handle_interaction)          # a tap on a choice (GUI-1)
+        self.add_event("ovos.document.print.response", self.handle_printing)
 
     # ---- helpers -------------------------------------------------------------
 
@@ -100,6 +116,13 @@ class BricksSkill(OVOSSkill):
         shop = f" · Pick a Brick: {element}" if self.settings.get("pick_a_brick", True) else ""
         return f"{colour} · {element}{shop}"
 
+    def _text(self, dialog):
+        """A dialog's text, to show on the screen."""
+        try:
+            return self.resources.render_dialog(dialog)
+        except Exception:
+            return ""
+
     def _safely(self, fn, message):
         try:
             fn(message)
@@ -107,7 +130,28 @@ class BricksSkill(OVOSSkill):
             self.log.warning(f"bricks-data: {e}")
             self.speak_dialog("offline")
 
-    # ---- what was said -------------------------------------------------------
+    def _remember(self, part, colour):
+        """The brick "put it on my list" will mean."""
+        self.last = {"num": part["num"], "name": part["name"], "color": colour["id"],
+                     "el": newest_element(colour["el"]), "img": colour["img"]} if colour else None
+
+    def _tell(self, part, wanted_colours=None):
+        """Say and show the brick found."""
+        w = self.words
+        name = words.part_name(part["name"], w)
+        colour = best_color(part, wanted_colours)
+        element = newest_element(colour["el"]) if colour else None
+        data = {"name": name, "num": words.digits(part["num"])}
+        if colour and element:
+            data.update(colour=self._colour(colour["id"]), element=words.digits(element))
+            self.speak_dialog("found" if wanted_colours else "found_any_colour", data)
+        else:
+            self.speak_dialog("found_no_element", data)
+        self._remember(part, colour)
+        self._show(colour and colour["img"], part["name"],
+                   self._caption(self._colour(colour["id"]), element) if colour else part["num"])
+
+    # ---- finding a brick ------------------------------------------------------
 
     @intent_handler("find.intent")
     def handle_find(self, message):
@@ -120,10 +164,9 @@ class BricksSkill(OVOSSkill):
             self.speak_dialog("describe")
             return
         colours = wanted.get("colors")
-        hits = self.catalogue.find(wanted)
+        hits = self.catalogue.find(wanted, limit=CHOICES)
         if not hits and colours:                         # the shape exists, but not in that colour?
-            shape = dict(wanted, colors=None)
-            others = self.catalogue.find(shape, limit=1)
+            others = self.catalogue.find(dict(wanted, colors=None), limit=1)
             if others:
                 part = self.catalogue.part(others[0]["num"])
                 best = sorted(part["colors"], key=lambda c: -len(c["sets"]))[:3]
@@ -134,20 +177,54 @@ class BricksSkill(OVOSSkill):
         if not hits:
             self.speak_dialog("not_found")
             return
-        part = self.catalogue.part(hits[0]["num"])
-        name = words.part_name(part["name"], w)
-        colour = best_color(part, colours)
-        element = newest_element(colour["el"]) if colour else None
-        data = {"name": name, "num": words.digits(part["num"])}
-        if colour and element:
-            data.update(colour=self._colour(colour["id"]), element=words.digits(element))
-            self.speak_dialog("found" if colours else "found_any_colour", data)
-        else:
-            self.speak_dialog("found_no_element", data)
-        if len(hits) > 1:
-            self.speak_dialog("or_maybe", {"name": words.part_name(hits[1]["name"], w)})
-        self._show(colour and colour["img"], part["name"],
-                   self._caption(self._colour(colour["id"]), element) if colour else part["num"])
+        choices = [h for h in hits if h["uses"] >= hits[0]["uses"] * CHOICE_SHARE]
+        if len(choices) == 1:
+            self._tell(self.catalogue.part(hits[0]["num"]), colours)
+            return
+        self._offer(choices, colours)
+
+    def _offer(self, hits, colours):
+        """A few bricks fit: show them with pictures and ask which one."""
+        w = self.words
+        parts = [p for p in (self.catalogue.part(h["num"]) for h in hits) if p]
+        if len(parts) == 1:
+            self._tell(parts[0], colours)
+            return
+        self.offered = [(p, colours) for p in parts]
+        items = []
+        for i, part in enumerate(parts, 1):
+            colour = best_color(part, colours) or best_color(part)
+            items.append({"label": f"{i}. {words.part_name(part['name'], w)}", "value": part["num"],
+                          "image": colour and colour["img"] or ""})
+        self.gui["prompt"] = self._text("which_one")
+        self.gui["items"] = items
+        self.gui.show_page("SYSTEM_select", override_idle=120)
+        answer = self.get_response("which_one", num_retries=1)
+        if not self.offered:                             # a tap on the screen answered first
+            return
+        picked = words.choice(answer, [p["name"] for p in parts], w) if answer else None
+        self.offered = []
+        if picked is None:
+            self.speak_dialog("not_chosen")
+            return
+        self._tell(parts[picked], colours)
+
+    def _picked(self, value):
+        for part, colours in self.offered:
+            if part["num"] == str(value):
+                self.offered = []
+                self._tell(part, colours)
+                return
+
+    def handle_tapped(self, message):
+        self._picked((message.data or {}).get("value"))
+
+    def handle_interaction(self, message):
+        data = message.data or {}
+        if data.get("namespace") == self.skill_id and data.get("event") == "select":
+            self._picked((data.get("data") or {}).get("value"))
+
+    # ---- asking about a number ------------------------------------------------
 
     @intent_handler("part.intent")
     def handle_part(self, message):
@@ -164,6 +241,7 @@ class BricksSkill(OVOSSkill):
                                    "num": words.digits(part["num"]),
                                    "colours": len(part["colors"]), "sets": len(in_sets)})
         colour = best_color(part)
+        self._remember(part, colour)
         if colour:
             self._show(colour["img"], part["name"],
                        self._caption(self._colour(colour["id"]), newest_element(colour["el"])))
@@ -179,12 +257,13 @@ class BricksSkill(OVOSSkill):
             self.speak_dialog("element_unknown", {"element": words.digits(el or "?")})
             return
         num, color_id = found
-        part = self.catalogue.part(num) or {"name": num, "colors": []}
+        part = self.catalogue.part(num) or {"num": num, "name": num, "colors": []}
         self.speak_dialog("element", {"element": words.digits(el), "colour": self._colour(color_id),
                                       "name": words.part_name(part["name"], self.words),
                                       "num": words.digits(num)})
         colour = next((c for c in part["colors"] if c["id"] == color_id), None)
         if colour:
+            self._remember(part, dict(colour, el=[el]))
             self._show(colour["img"], part["name"], self._caption(self._colour(color_id), el))
 
     @intent_handler("colours.intent")
@@ -238,3 +317,76 @@ class BricksSkill(OVOSSkill):
         self.speak_dialog("set", {"num": words.digits(s["num"].split("-")[0]), "name": s["name"],
                                   "year": s["year"], "parts": s["parts_count"]})
         self._show(s["img"], s["name"], f"{set_num(s['num'])} · {s['year']} · {s['parts_count']}")
+
+    # ---- my brick list --------------------------------------------------------
+
+    def _line_text(self, line, spoken=False):
+        """"4 × rød 2 gange 4 klods" on the screen; said without the ×."""
+        name = words.part_name(line["name"], self.words, bare=True)
+        return f"{line['count']}{'' if spoken else ' ×'} {self._colour(line['color'])} {name}"
+
+    @intent_handler("add.intent")
+    def handle_add(self, message):
+        if not self.last:
+            self.speak_dialog("nothing_to_add")
+            return
+        n = words.count(message.data.get("count") or message.data.get("utterance"), self.words)
+        line = self.bricks.add(self.last, n)
+        self.speak_dialog("added", {"count": n, "colour": self._colour(line["color"]),
+                                    "name": words.part_name(line["name"], self.words, bare=True),
+                                    "total": self.bricks.total})
+
+    @intent_handler("remove.intent")
+    def handle_remove(self, message):
+        line = self.bricks.remove_last()
+        if not line:
+            self.speak_dialog("list_empty")
+            return
+        self.speak_dialog("removed", {"line": self._line_text(line, spoken=True)})
+
+    @intent_handler("read_list.intent")
+    def handle_read_list(self, message):
+        self._safely(self._read_list, message)
+
+    def _read_list(self, message):
+        if not self.bricks.items:
+            self.speak_dialog("list_empty")
+            return
+        lines = [self._line_text(line, spoken=True) for line in self.bricks.items]
+        self.speak_dialog("list", {"total": self.bricks.total, "lines": words.listing(lines, self.words)})
+        self.gui["title"] = self.words["slip"]["title"]
+        self.gui["items"] = [{"title": self._line_text(line), "subtitle": line.get("el") or line["num"],
+                              "image": line.get("img") or ""} for line in self.bricks.items]
+        self.gui.show_page("SYSTEM_list", override_idle=120)
+
+    @intent_handler("clear_list.intent")
+    def handle_clear_list(self, message):
+        if not self.bricks.items:
+            self.speak_dialog("list_empty")
+            return
+        if self.ask_yesno("clear_list_sure", {"total": self.bricks.total}) == "yes":
+            self.bricks.clear()
+            self.speak_dialog("list_cleared")
+
+    @intent_handler("print.intent")
+    def handle_print(self, message):
+        self._safely(self._print, message)
+
+    def _print(self, message):
+        if not self.bricks.items:
+            self.speak_dialog("list_empty")
+            return
+        colours = self.catalogue.colors()
+        texts = self.words["slip"]
+        page = slip.html(self.bricks.items, texts, self._colour,
+                         lambda c: colours.get(c, {}).get("rgb"),
+                         lambda name: words.part_name(name, self.words, bare=True))
+        path = self.bricks.path.with_name("order-slip.html")
+        path.write_text(page, encoding="utf-8")
+        self.bus.emit(Message("ovos.document.print",
+                              {"id": "bricks-order-slip", "title": texts["title"], "html": page}))
+        self.speak_dialog("order_slip", {"total": self.bricks.total})
+
+    def handle_printing(self, message):
+        if (message.data or {}).get("id") == "bricks-order-slip" and message.data.get("shown") == "tap":
+            self.speak_dialog("tap_to_print")
