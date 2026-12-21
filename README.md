@@ -1,4 +1,4 @@
-# Bricks
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png' card_color='#FFB300' width='50' height='50' style='vertical-align:bottom'/> Bricks
 
 > **Concept** – an idea being tried out: built, but not yet used day to day.
 > It may change a lot, or be dropped. Not in the Emkay store yet.
